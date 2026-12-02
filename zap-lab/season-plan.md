@@ -2,218 +2,246 @@
 
 Ten one-hour practices to get a team of 9–11 year olds ready for the NC Science Olympiad elementary **Zap Lab** event in March.
 
-Event page: <https://ncscienceolympiad.ncsu.edu/resources/elementary/zap-lab/>
+The event rules, format, and the official topic list (a–t) are in [README.md](README.md). This plan is built around them.
 
-## What the event covers
+## What the event demands, and how this plan answers it
 
-The event page lists these topics: **circuits, conductors, insulators, lamps, diodes, resistors, voltage, current, resistance, schematic drawings, meter reading, power sources, and basic electrical safety.**
+| The event… | So every practice… |
+|---|---|
+| Is a **station rotation**: 10–12 stations, 2–3 minutes each, 3–7 questions per station (about 30 seconds a question) | Ends with a **timed mini station round** (from Lesson 2 on), and Lessons 9 and 10 are full mock events |
+| Allows **pencils only**: no notes, no calculator | Has a quick **mental-math** warm-up, and all math uses whole numbers |
+| Tests **reasoning, not memorization**; prediction is where teams struggle most | Includes **"Will it light?" prediction** questions: predict first, then test |
+| Is played by **teams of 2** | Practices **pair strategy**: split the questions, check each other's answers |
+| Uses real objects, diagrams, and meter readouts at stations | Uses real circuits and pictures of meters in station rounds, not just written questions |
 
-For the format, rules, scoring, and the official topic list, see [README.md](README.md). In short: it is a 50-minute **station rotation** (10–12 stations, 2–3 minutes each), pencils only, no calculator, teams of 2.
+## Official topic coverage
 
-| Topic | Where it's taught | Where it's reviewed |
+Each topic letter from the official rules (see [README.md](README.md)), where it is taught, and where it comes back. Station rounds in every lesson after a topic is taught mix in older topics, so everything gets reviewed several times.
+
+| # | Official topic (short) | Taught | Reviewed |
+|---|---|---|---|
+| a | Sources of electrical energy (batteries, **outlets**) | 2, 8 | 9, 10 |
+| b | Electricity is energy that powers devices | 8 | 9, 10 |
+| c | Conductors and insulators, and their roles | 2 | 3, 9, 10 |
+| d | Classify materials as conductors or insulators | 2 | 4, 9, 10 |
+| e | Parts of a circuit: source, wires, switch, load | 1 | 3, 5 |
+| f | Terms and units: V, A, Ω, **W** | 1, 6 | 7, 8, 9, 10 |
+| g | Open vs. closed circuits | 1 | 3, 5 |
+| h | Construct and interpret diagrams and schematics | 3 | 4–10 |
+| i | Predict whether a circuit will work | 3 | 4, 5, 7, 9, 10 |
+| j | Series vs. parallel | 4 | 6, 9, 10 |
+| k | How current flows through a complete circuit | 1 | 3, 4 |
+| l | Voltage provides the energy that moves current | 1, 6 | 8, 9 |
+| m | Resistance affects current | 1, 6 | 7, 9 |
+| n | Electrical symbols | 3 | 4–10 |
+| o | Interpret measurements and meter readings | 1, 6 | 7, 8, 9, 10 |
+| p | Analyze scenarios: will the bulb light? | 3 | 4, 5, 7, 9, 10 |
+| q | Troubleshoot missing connections or wrong parts | 5 | 7, 9, 10 |
+| r | Everyday uses in homes, schools, communities | 8 | 9, 10 |
+| s | Safe practices | 1, 2 | every lesson, 9, 10 |
+| t | Apply knowledge to diagrams, models, real situations | every lesson | 9, 10 |
+| — | Components named in the rules: **lamps, diodes, resistors** | 1, 7 | 9, 10 |
+
+## How every practice runs (60 minutes)
+
+| Minutes | Block | Notes |
 |---|---|---|
-| Circuits (open/closed, complete loop) | 1 | 3, 4, 9 |
-| Electrical safety | 1, 2 | every lesson |
-| Conductors and insulators | 2 | 9 |
-| Schematic drawings | 1 (intro), 3 | 4–10 |
-| Series and parallel | 4 | 8, 9 |
-| Switches | 1, 5 | 9 |
-| Voltage, current, resistance | 1 | 4, 6, 8 |
-| Meter reading | 1 | every lesson, 9 |
-| Resistors (and color code) | 6 | 7, 9 |
-| Ohm's law | 1 (discover), 6 (use) | 9, 10 |
-| Lamps | 1, 4 | 9 |
-| Diodes and LEDs | 7 | 9 |
-| Power sources (batteries, solar, generators, fruit batteries) | 8 | 10 |
+| 0–5 | **Hook** | A mystery, a challenge, or a "whoa" demo, before any talking. |
+| 5–8 | **Brain warm-up** | 3 quick mental-math or "predict it" questions on a whiteboard, no calculator. |
+| 8–42 | **Build and measure** | Short hands-on challenges, 5–10 minutes each. Talk for no more than 2 minutes at a time. Wiggle break in the middle. |
+| 42–55 | **Mini station round** | 3–4 stations, **2.5 minutes each**, 3–5 questions per station, timer and answer sheet. Mix today's topic with older ones. Score it on the spot. |
+| 55–60 | **Wrap-up** | Go over missed questions, cash in Spark Points, take-home mission. |
 
-## How every practice runs
+Lesson 1 (already printed) has no station round. Lessons 9 and 10 swap the blocks for a full mock event.
 
-Kids show up after school with low batteries of their own, so every session follows the same rhythm:
+### Running a station round
 
-1. **Hook (5 min).** A mystery, a challenge, or a "whoa" demo, before any talking.
-2. **Build and measure (35–40 min).** Short challenges, 5–10 minutes each. Talk for no more than two minutes at a time, ideally while their hands are busy.
-3. **Wiggle break (3 min)** somewhere in the middle.
-4. **Lightning round (5 min).** Quick-fire quiz questions, points for correct answers. This doubles as test practice.
-5. **Take-home mission (1 min).** One small thing to notice at home and report next week.
+- **Stations:** a clipboard or folder per station, **question-side down**, with any objects or circuits it needs. Number them.
+- **Rules, same as the real event:** don't flip until "start," flip back before leaving, no going back, no skipping ahead, stay put until time is called. Start the team at a different station number each week so they practice writing in the right spot on the answer sheet.
+- **Pair strategy:** one kid reads the questions aloud, both think, one writes. Split long stations ("you take 1–2, I take 3–4"). If stuck after 20 seconds, guess and move on. Blank answers score zero.
+- **Rest stations:** in full mocks, include one so kids learn to use it to double-check earlier thinking without going back.
+- **Alternate:** pair them with the coach, or run them as a second team. They should be ready to step in on tournament day.
+- Keep a **station bank** (index cards or a shared doc) of every question used, so Lessons 9 and 10 can pull from it.
 
-**Spark Points.** One point for a good question, safe work, helping a teammate, or a right answer. Cash them in for stickers or candy at the end. Cheap, and it works.
+### Engagement tools
 
-**Rotating jobs.** Builder (hands on parts), Meter Boss (holds the probes), Recorder (writes it down). Rotate every challenge so everyone does everything. With two kids, the coach is Recorder.
-
-**Lab notebook.** Each kid keeps a folder with every worksheet. It becomes their study guide in February.
-
-**Alternate.** Have the alternate attend whenever possible and rotate them into jobs. They should be able to step in on tournament day.
+- **Spark Points:** one point for a good question, safe work, helping a teammate, or a right answer. Cash in for stickers or candy.
+- **Rotating jobs** during builds: Builder, Meter Boss, Recorder.
+- **Lab notebook:** each kid keeps every worksheet in a folder as their study guide.
+- **Predict first:** before any build or measurement, everyone writes a prediction. Points for correct predictions. This is the skill the event leader said teams struggle with most.
 
 ## Shopping list
 
-The kit (battery holder, bulb, switch, wires) and the multimeter cover Lesson 1. For the rest of the season, add:
+The kit (battery holder, bulb, switch, wires) and the multimeter cover Lesson 1. For the rest of the season:
 
 | Item | For | Notes |
 |---|---|---|
-| Alligator clip leads (20+) | All lessons | The single most useful thing. Kids can connect anything to anything. |
-| AA batteries (big pack) and 1×, 2×, 4× AA holders with leads | 1, 4, 6, 8 | Different holders make "more push" easy to show. |
-| Extra bulbs and bulb holders (same type as the kit, 3+) | 4 | Series and parallel need at least 2–3 bulbs. |
-| Assorted resistor kit (1/4 W) | 1, 6, 7 | Need at least 100 Ω, 220 Ω, 330 Ω, 1 kΩ. |
-| Assorted LEDs (5 mm, several colors) | 7 | |
+| Alligator clip leads (20+) | All | The single most useful thing. |
+| AA batteries (big pack); 1×, 2×, 4× AA holders with leads | 1, 4, 6, 8 | Different holders make "more push" easy to show. |
+| Extra bulbs and bulb holders (3+, same type as the kit) | 3, 4 | Series and parallel need 2–3 bulbs. |
+| Assorted resistor kit (1/4 W) | 6, 7 | At least 100 Ω, 220 Ω, 330 Ω, 1 kΩ. |
+| Assorted 5 mm LEDs | 7 | |
 | Rectifier diodes (1N4001) | 7 | The "one-way valve." |
-| Small DC motor and a piezo buzzer | 5, 8 | Motors double as generators in Lesson 8. |
+| Small DC motor, piezo buzzer | 5, 8 | Motors double as generators in Lesson 8. |
 | Small solar cell (2–5 V) with leads | 8 | |
 | Copper strips or pennies, zinc galvanized nails, lemons | 8 | Fruit battery. |
-| Push-button switch and an SPDT (two-way) switch | 5 | |
-| Steady-hand "buzz wire" game kit, or stiff wire + buzzer | 5 | |
-| Second multimeter | All | Two kids with two meters means no one is waiting. |
-| Cheap analog (needle) multimeter or ammeter | 9 | "Meter reading" questions may show an analog dial. |
-| Snap Circuits Jr. (optional) | Any | Fast, foolproof builds for fun days and for the alternate to practice at home. |
+| Push-button switch | 5 | |
+| Steady-hand "buzz wire" kit, or stiff wire and a buzzer | 5 | |
+| Second multimeter | All | No waiting for a turn. |
+| Cheap analog (needle) multimeter | 6, 9 | Stations may show analog dials. |
+| Clipboards or folders (12), index cards, kitchen timer | 2–10 | The station round kit. |
+| Unplugged items for "safe or unsafe?" props: old cord, power strip, outlet cover | 2, 8 | Props only. Never plugged in. |
+| Snap Circuits Jr. (optional) | Any | Fast builds, and home practice for the alternate. |
 
 ## Lesson by lesson
 
-Each lesson gets its own printable PDF (coach plan plus kid notebook pages) in this folder, made a week or so ahead of time.
+Each lesson gets its own printable PDF (coach plan plus kid notebook pages) in [lessons/](lessons/), made a week or so ahead. Minutes are a guide; skip a challenge before skipping the station round.
 
 ---
 
 ### Lesson 1: Build a Flashlight
 
-**PDF:** [lesson-01-build-a-flashlight.pdf](lesson-01-build-a-flashlight.pdf)
+**PDF:** [lessons/lesson-01-build-a-flashlight.pdf](lessons/lesson-01-build-a-flashlight.pdf) · **Topics:** e, g, k, l, m, f, o, s
 
-- **Hook:** Lights off. "The power's out. Build a flashlight." Hand over a pile of parts with no instructions.
-- **Activities:** Make the bulb light; add a switch; wiggle break "human circuit"; meet the multimeter; voltage hunt (1 battery, 2 batteries, dead battery); resistance hunt (wire, bulb, switch on and off, your own body, pencil lines); discover Ohm's law (more push → more flow, more squeeze → less flow).
-- **Big ideas:** Circuits need a complete loop. Open vs. closed. Voltage = push, current = flow, resistance = squeeze.
+- **Hook:** Lights off. "The power's out. Build a flashlight." A pile of parts, no instructions.
+- **Activities:** Make the bulb light; add a switch; "human circuit" wiggle break; meet the multimeter; voltage hunt; resistance hunt (including skin, and pencil lines); discover "more push → more flow, more squeeze → less flow."
+- **Big ideas:** A circuit is a complete loop. Open vs. closed. Voltage = push, current = flow, resistance = squeeze.
 - **Take-home:** Find 3 battery-powered things and their voltages.
 
 ---
 
-### Lesson 2: Conductor or Insulator?
+### Lesson 2: Conductor or Insulator? (and Staying Safe)
 
-- **Hook:** A "mystery bag" of objects (coin, eraser, foil, key, plastic spoon, pencil lead, rubber band, paper clip, glass marble, aluminum can with and without its paint scratched). Kids sort them by guess first.
-- **Activities:**
-  - Turn the flashlight into a **conductivity tester**: leave a gap in the loop, touch the two loose wire ends to each object. Lights = conductor.
-  - Check each with the multimeter on Ω (or the continuity beep, if the meter has one). Compare to the bulb test.
-  - Surprises to discuss: pencil "lead" is graphite, which conducts; a painted can doesn't until you scratch the paint.
-  - Water: test tap water vs. salt water with the meter. Salt water conducts better. Ties into safety (why you don't touch outlets with wet hands).
-  - **Safety deep-dive:** Why wires have plastic coats (insulators). Why we never use wall power. Why you stay away from downed power lines. Kids design a "safety poster" with three rules.
-- **Big ideas:** Conductors (mostly metals) let current flow easily. Insulators (plastic, rubber, glass, wood, air) don't. Insulation keeps us safe.
-- **Take-home:** Find 3 insulators protecting you from electricity at home (cord coating, outlet cover, switch plate).
+**Topics:** c, d, a (outlets), s · **Station round review:** e, f, g
+
+- **Hook (5):** A "mystery bag" (coin, eraser, foil, key, plastic spoon, pencil lead, rubber band, paper clip, glass marble, painted can). Kids sort by guess.
+- **Warm-up (3):** "Which is the unit of push?" and two other Lesson 1 recalls.
+- **Conductivity tester (12):** Leave a gap in the flashlight loop and touch the loose ends to each object. Lights = conductor. Check with the meter's Ω setting. Surprises: graphite conducts; a painted can doesn't until scratched.
+- **Water (5):** Meter on tap water vs. salt water. Salt water conducts better. That's why wet hands and electricity don't mix.
+- **Safety and outlets (12):** Outlets are a power source too, with far more push than batteries (120 V vs. 1.5 V), enough to get through skin. Why cords have plastic coats, why electrician tools have rubber handles (the organizers' own sample question). "Safe or unsafe?" props: frayed cord, overloaded power strip, kite near power lines, metal fork in a toaster, pulling a plug by the cord. Kids sort picture cards fast.
+- **Mini station round (13):** 3 stations. (1) Real objects on a tray: conductor or insulator? (2) Safety pictures: safe or unsafe, and why. (3) Lesson 1 review: units and open vs. closed.
+- **Take-home:** Find 3 insulators at home protecting you from electricity.
 
 ---
 
-### Lesson 3: Speak Schematic
+### Lesson 3: Speak Schematic, Predict the Outcome
 
-- **Hook:** "Secret code." Show a schematic with no explanation. "Engineers all over the world can read this. By the end of today, so can you."
-- **Activities:**
-  - Symbol flashcards: battery (cell), battery (multiple cells), lamp, switch (open and closed), resistor, wire, wires joined vs. crossing, LED, diode, motor, buzzer, voltmeter (V in a circle), ammeter (A in a circle), ground.
-  - **Schematic relay race:** Coach calls a part, kids race to the whiteboard and draw the symbol.
-  - **Build from the drawing:** Coach hands out 3 schematics of increasing difficulty; kids build each one.
-  - **Draw from the build:** Coach builds a mystery circuit; kids draw its schematic.
-- **Big ideas:** Schematics show *how parts connect*, not what the circuit looks like. Wires can be drawn straight and neat even when the real wires are messy.
-- **Take-home:** Draw the schematic of a flashlight or a doorbell at home.
+**Topics:** h, n, i, p · **Station round review:** c, d, g, s
+
+- **Hook (5):** "Secret code." Show a schematic. "By the end of today you can read this, and tell me if it works without building it."
+- **Warm-up (3):** "Will it light?" with 3 quick sketches (one has a gap).
+- **Symbols (8):** Flashcards for cell, battery, lamp, switch (open and closed), resistor, wire, junction vs. crossing, LED, diode, motor, buzzer, voltmeter, ammeter. Schematic relay race at the whiteboard.
+- **Build from the drawing (8):** Coach hands out 3 schematics of increasing difficulty; kids build each.
+- **Predict, then test (10):** 6 diagram cards. Kids predict "lights / doesn't light" and why, then build to check. Include the classic traps: both wires on the same battery end, a gap, a switch open, a short circuit that bypasses the bulb, a bulb touching only one wire.
+- **Mini station round (13):** 3–4 stations of schematics and "will it light?" pictures, plus a conductors and safety review station.
+- **Take-home:** Draw the schematic of a flashlight or doorbell at home.
 
 ---
 
 ### Lesson 4: Series vs. Parallel
 
-- **Hook:** Old-style holiday light string: "Why does the whole string go dark when one bulb burns out, but your house lights don't?" (Bring a string or show a short video.)
-- **Activities:**
-  - Build 2 bulbs **in series** (one loop). Brightness? Unscrew one bulb: what happens?
-  - Build 2 bulbs **in parallel** (two loops off the same battery). Brightness? Unscrew one.
-  - Add a 3rd bulb to each. Series gets dimmer; parallel stays bright (but the battery drains faster).
-  - Measure voltage across each bulb in both circuits. In series, the push is shared (they add up to the battery voltage). In parallel, every bulb gets the full push.
-  - Draw both schematics.
-- **Big ideas:** Series = one path; break it and everything stops; voltage is shared. Parallel = multiple paths; each one works on its own; each gets the full voltage. Houses are wired in parallel.
-- **Take-home:** Which things in your house must be in parallel? How can you tell?
+**Topics:** j, i, p, h · **Station round review:** n, c, d, a
+
+- **Hook (5):** "Why does an old string of holiday lights go dark when one bulb breaks, but your house lights don't?"
+- **Warm-up (3):** "3 batteries of 1.5 V in a row: how many volts?" and 2 more.
+- **Series (8):** 2 bulbs in one loop. Brightness? Unscrew one. Add a third: dimmer.
+- **Parallel (8):** 2 bulbs on separate branches. Unscrew one: the other stays lit. Add a third: brightness stays the same (the organizers' sample question).
+- **Measure (6):** Voltage across each bulb. Series: the push is shared and adds up to the battery. Parallel: each bulb gets the full push.
+- **Batteries in series (3):** Voltages add (1.5 + 1.5 = 3 V).
+- **Mini station round (13):** Series or parallel? What happens if this bulb is removed? Which bulbs light with this switch open?
+- **Take-home:** Which things in your house must be wired in parallel? How do you know?
 
 ---
 
-### Lesson 5: Switches and Control (Game Day)
+### Lesson 5: Switches and Circuit Detectives
 
-- **Hook:** Build a **steady-hand buzz wire game**: a bent bare wire, a loop on a handle, and a buzzer. Touch the wire and it buzzes. Kids compete for the best time.
-- **Activities:**
-  - Explain the game as a switch: the loop touching the wire closes the circuit.
-  - Push-button vs. toggle switch. Build a "doorbell" with a push button and buzzer.
-  - **Two-way switch puzzle:** "How does the hallway light at home turn on from either end?" Build it with two SPDT switches (coach preps a diagram).
-  - Make a simple "quiz board": wires behind cardboard connect questions to correct answers; a correct pair lights the bulb. Kids write electricity questions on it for next week.
-- **Big ideas:** A switch is a controlled gap. Switches can be in series (both must be on, like "AND") or parallel (either one turns it on, like "OR").
-- **Take-home:** Count how many switches are in your kitchen.
+**Topics:** q, e, g, i, p · **Station round review:** j, h, n
 
----
-
-### Lesson 6: Resistors and Ohm's Law for Real
-
-- **Hook:** **Pencil dimmer.** Draw a fat graphite line on paper; slide a wire along it with an LED or bulb in the circuit. The light dims as the line gets longer.
-- **Activities:**
-  - What a resistor is (a part made to squeeze the flow on purpose). Where they're used (volume knobs, dimmers, protecting LEDs).
-  - Measure each resistor's ohms with the meter.
-  - **Color code game:** Decode the stripes with a printed chart ("Big Brown Rabbits Often Yield Great Big Vocal Groans Willingly" or a kid-made mnemonic). Check answers with the meter.
-  - **Ohm's law lab:** For 100 Ω, 220 Ω, and 1 kΩ, measure current at 1.5 V, 3 V, and 6 V. Fill in the table. Find the pattern: V = I × R.
-  - Introduce the **Ohm's law triangle** (V on top, I and R on the bottom; cover the one you want). Practice 5 easy word problems with round numbers.
-- **Big ideas:** V = I × R. More resistance → less current. More voltage → more current.
-- **Take-home:** 5 Ohm's law practice problems (round numbers only).
+- **Hook (5):** **Steady-hand buzz wire game.** The loop touching the wire closes the circuit. Kids compete for the best time.
+- **Warm-up (3):** "Which switch turns on which bulb?" diagram.
+- **Switches (8):** Push button vs. toggle. Build a doorbell with a push button and buzzer. Two switches in series (both must be on) vs. in parallel (either one works).
+- **Circuit detectives (18):** Coach builds 4 broken circuits before practice, each with one hidden fault: dead battery, loose or missing wire, burnt-out bulb, open switch, a wire bypassing the bulb. Teams race to find each fault, first by looking, then with the meter (voltage across a battery, continuity of wires and bulbs). Repeat with kids hiding faults for each other.
+- **Mini station round (13):** Troubleshooting pictures ("why won't this bulb light?"), switch diagrams, and series vs. parallel review.
+- **Take-home:** Count the switches in your kitchen.
 
 ---
 
-### Lesson 7: Diodes and LEDs: One-Way Streets
+### Lesson 6: Volts, Amps, Ohms, and Watts (Numbers Day)
 
-- **Hook:** Hand kids an LED and a battery. "Make it light." Half will get it backwards. "Why does it only work one way?"
-- **Activities:**
-  - Diode = one-way valve for current. Long leg (+) and flat side (−) on an LED.
-  - Put a 1N4001 diode in the flashlight circuit both ways. The bulb lights one way only.
-  - Use the meter's diode setting (the arrow-and-bar symbol) to test a diode both ways.
-  - **Why LEDs need a resistor:** Coach demo only, with a sacrificial LED and a 4-battery pack, no resistor. It flashes and dies. Then with a 220 Ω resistor: happy LED.
-  - Build a "traffic light" with red, yellow, and green LEDs on parallel branches with their own switches.
-  - Draw diode and LED schematic symbols. The arrow points the way current flows.
-- **Big ideas:** Diodes let current flow one way. LEDs are diodes that make light, use far less power than bulbs, and need a resistor to protect them.
-- **Take-home:** Find 3 LEDs at home (hint: chargers, TVs, appliances).
+**Topics:** f, l, m, o · **Station round review:** q, j, i
 
----
-
-### Lesson 8: Power Sources
-
-- **Hook:** **Lemon battery.** Stick a copper strip (or penny) and a zinc nail into a lemon. Measure voltage. Chain 3–4 lemons in series to light an LED.
-- **Activities:**
-  - Measure voltage of different sources: AA, AAA, C, D, 9 V, coin cell, lemon, potato, solar cell (in light and in shade).
-  - Batteries in series (voltages add) vs. in parallel (same voltage, lasts longer). Connects back to Lesson 4.
-  - **Motor as generator:** Spin a small motor's shaft by hand (or with string) while measuring voltage. Motion makes electricity.
-  - Energy conversion chain: chemical (battery) → electrical → light/heat/motion/sound. Kids draw arrows for each device used this season.
-  - Brief talk on where wall power comes from: power plants, wind, solar, hydro. Big generators spinning.
-- **Big ideas:** Batteries turn chemical energy into electrical energy. Solar cells turn light into electricity. Generators turn motion into electricity. Voltages add in series.
-- **Take-home:** Read the label on a wall charger: what voltage goes in and what comes out?
+- **Hook (5):** **Pencil dimmer.** A fat graphite line on paper; slide a wire along it with a bulb in the circuit. The light dims as the line gets longer.
+- **Warm-up (3):** 3 mental-math problems with easy numbers.
+- **Ohm's law lab (10):** One resistor (100 Ω), 1, 2, then 4 batteries. Measure the current each time. Double the push, double the flow. Introduce **V = I × R** and the triangle (cover the one you want).
+- **Watts (5):** Power is how fast energy is used: **watts = volts × amps**. Compare bulb labels (a 60 W lamp vs. a 10 W LED bulb). Everyday framing: "Which uses more energy?"
+- **Meter reading drills (8):** Printed pictures of digital and analog meter faces. "What does it read? What unit? What setting?" Practice mA vs. A (1000 mA = 1 A), kΩ vs. Ω (1 kΩ = 1000 Ω), and "OL."
+- **Mental-math practice (3):** 4 whole-number problems, for example 6 V ÷ 2 Ω, 3 A × 4 Ω, 12 V × 2 A = ? W.
+- **Mini station round (13):** Units matching, one meter-face station, one Ohm's law station, one review station.
+- **Take-home:** 5 Ohm's law and watts problems, whole numbers only.
 
 ---
 
-### Lesson 9: Circuit Detectives (Troubleshooting and Meter Reading)
+### Lesson 7: Lamps, Resistors, Diodes, and LEDs
 
-- **Hook:** **Broken circuits.** Coach builds 4 circuits before practice, each with a hidden fault (dead battery, loose wire, burnt bulb, switch broken, backwards LED, a missing connection). Kids race to find and fix each one using only the meter.
-- **Activities:**
-  - **Black boxes:** Shoe boxes with hidden circuits and two or three terminals sticking out. Kids use the meter to guess what's inside, then open to check.
-  - **Meter reading drills:** Printed pictures of digital and analog meter faces. "What does it read? What units?" Practice reading needle scales, picking the right range, and spotting "OL."
-  - **Quiz board** from Lesson 5 loaded with kid-written questions.
-  - Review the topic table at the top of this plan. Kids mark what they feel shaky on.
-- **Big ideas:** Measure, don't guess. Voltage across a part, current through the loop, resistance with the power off.
-- **Take-home:** Study the lab notebook; 10 practice questions.
+**Topics:** components (lamps, diodes, resistors), m, i, p, q · **Station round review:** f, o, l
+
+- **Hook (5):** Hand kids an LED and a battery: "Make it light." Half will get it backwards. "Why does it only work one way?"
+- **Warm-up (3):** "Will it light?" with a diode drawn both ways.
+- **Diodes (8):** A one-way valve. Put a 1N4001 in the flashlight circuit both ways. Schematic arrow = the direction current flows. LED polarity: long leg is +.
+- **Resistors (6):** A part made to squeeze current on purpose. Color code quick look; measure with the meter. Use one to dim a bulb.
+- **Why LEDs need a resistor (5):** Coach demo with a spare LED on a 4-battery pack, no resistor: it flashes and dies. With a 220 Ω resistor: fine.
+- **Build a traffic light (8):** Red, yellow, green LEDs on parallel branches, each with a resistor and a switch. Predict, then test.
+- **Mini station round (13):** Lamp vs. LED vs. diode vs. resistor identification; "will this LED light?" (polarity); find the fault with a backwards diode; meter review.
+- **Take-home:** Find 3 LEDs at home.
 
 ---
 
-### Lesson 10: Mock Tournament
+### Lesson 8: Power Sources and Electricity in Everyday Life
 
-- **Hook:** Make it feel real: name tags, a timer, a "judge" (a parent or another coach).
-- **Activities:**
-  - **Timed written test** (20–25 min) covering every topic: vocabulary, schematics, Ohm's law, series vs. parallel, conductors, safety, reading meter faces.
-  - **Hands-on stations** (5 min each): build a circuit from a schematic; measure and record voltage, current, and resistance; identify conductors vs. insulators; find the fault.
-  - Practice teamwork: who reads, who builds, who writes, and how to split a test.
-  - Go over answers together. Note weak spots for any extra practices before March.
-- **Big idea:** Calm, careful, and checking your work wins.
-- **Take-home:** Pack list for tournament day (pencils, calculator if allowed, any allowed notes).
+**Topics:** a, b, r, s, l · **Station round review:** components, f, o
+
+- **Hook (5):** **Lemon battery.** Copper and zinc in a lemon; measure the voltage. Chain 3–4 lemons in series to light an LED.
+- **Warm-up (3):** "4 lemons at 1 V each, in series: total?"
+- **Sources (10):** Measure AA, AAA, C, D, 9 V, coin cell, lemon, solar cell (light vs. shade). Spin a motor by hand while measuring: motion makes electricity (that's how power plants work).
+- **Energy changes (6):** Electricity is energy. Kids draw arrows: battery (chemical) → electrical → light, heat, motion, sound. Classify devices: toaster (heat), fan (motion), speaker (sound), lamp (light).
+- **Everyday electricity scavenger hunt (8):** Picture cards or a walk around the school: where does electricity get used at home, at school, and in the community (traffic lights, street lights, hospitals, power lines), and what is its source (outlet or battery)? Revisit outlet and power line safety.
+- **Mini station round (13):** Source identification, energy-change matching, everyday applications, safety review.
+- **Take-home:** Read the label on a wall charger: volts in, volts out, and watts if listed.
+
+---
+
+### Lesson 9: Mock Event #1
+
+**Topics:** all (a–t)
+
+- **Setup:** 8 stations plus 1 rest station, **3 minutes each** (about 30 minutes). Pull from the station bank, with at least one station each for: conductors and insulators, safety, schematics, "will it light?", series and parallel, troubleshooting, meter reading and units, and sources and everyday uses. Include real objects and circuits at some stations.
+- **Run it like the real event (35):** Question-side down, timer, rotate, no going back, team answer sheet starting at a random station.
+- **Go over it (15):** Score together. Every missed question gets a 1-minute re-teach, hands-on where possible.
+- **Debrief (5):** What was hard? Did the pair strategy work? Note weak topics for Lesson 10.
+- **Take-home:** A 10-question practice sheet on their weakest topics.
+
+---
+
+### Lesson 10: Mock Event #2 (Tournament Dress Rehearsal)
+
+**Topics:** all (a–t), focused on the weak spots from Lesson 9
+
+- **Setup:** As close to the real thing as possible: 10–12 stations (including 1–2 rest stations), **2.5 minutes each**, a "judge" (a parent or another coach) running the timer, and new questions the kids have not seen.
+- **Run it (35)**, then **score and review (15)**.
+- **Tournament briefing (10):** What to bring (pencils only, no calculator, no notes). How rotation works. Guess rather than leave a blank. Stay calm when a question is unfamiliar; it's normal and it's fine to move on.
 
 ## If you get more practices
 
-Good add-on sessions, in priority order:
+In priority order:
 
-1. A second mock tournament, focused on whatever Lesson 10 showed was weak.
-2. **Electromagnets:** wrap wire around a nail and pick up paper clips. Fun, and connects to motors and generators.
-3. **Build-your-own-project day:** kids design a night light, alarm, or game using everything they've learned.
-4. **Static electricity:** balloons, a Van de Graaff video, and why lightning happens.
+1. **Another mock event** with new questions, focused on whatever is still weak.
+2. **Speed round day:** many short stations (1.5 minutes) to build pace.
+3. **Electromagnets** (enrichment, not on the topic list): wrap wire around a nail and pick up paper clips.
+4. **Design day:** kids design a night light, alarm, or game using everything they've learned, then draw its schematic.
 
 ## Resources
 
-- Event page, with linked practice packets, videos, and the coach Q&A doc: <https://ncscienceolympiad.ncsu.edu/resources/elementary/zap-lab/>
+- Event rules and reference: [README.md](README.md); organizers' presentation: [ref/](ref/)
+- Event page with linked practice packets and videos: <https://ncscienceolympiad.ncsu.edu/resources/elementary/zap-lab/>
 - TeachEngineering "Put a Spark in It!" electricity unit: <https://www.teachengineering.org/curricularunits/view/cub_electricity_curricularunit>
-- PhET "Circuit Construction Kit: DC" simulation (free, runs in a browser, great for home practice): <https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc>
+- PhET "Circuit Construction Kit: DC" (free browser simulation, great for "predict, then test" at home): <https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc>
