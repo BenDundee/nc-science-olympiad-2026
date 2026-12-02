@@ -8,7 +8,7 @@ Event page: <https://ncscienceolympiad.ncsu.edu/resources/elementary/zap-lab/>
 
 The event page lists these topics: **circuits, conductors, insulators, lamps, diodes, resistors, voltage, current, resistance, schematic drawings, meter reading, power sources, and basic electrical safety.**
 
-The page does not spell out the format (written test vs. hands-on stations), what kids may bring, or scoring. Check the official rules and the "Event Intel: Coach Questions & Answers" doc linked from the event page, and adjust Lessons 9 and 10 to match. This plan assumes a mix of written questions and hands-on tasks (building from a schematic, taking meter readings), which is how most circuit events run.
+For the format, rules, scoring, and the official topic list, see [README.md](README.md). In short: it is a 50-minute **station rotation** (10–12 stations, 2–3 minutes each), pencils only, no calculator, teams of 2.
 
 | Topic | Where it's taught | Where it's reviewed |
 |---|---|---|
