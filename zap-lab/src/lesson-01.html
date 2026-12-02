@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zap Lab Lesson 1</title>
+<style>
+  @page { size: Letter; margin: 0.55in 0.6in; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Helvetica, Arial, sans-serif; font-size: 10pt; line-height: 1.32; color: #1d1d1f; margin: 0; }
+  h1 { font-size: 21pt; margin: 0 0 2pt; color: #0b3d91; }
+  h2 { font-size: 13pt; margin: 14pt 0 5pt; color: #0b3d91; border-bottom: 2px solid #f2b705; padding-bottom: 2pt; }
+  h3 { font-size: 11pt; margin: 10pt 0 3pt; }
+  p { margin: 3pt 0 5pt; }
+  ul, ol { margin: 3pt 0 6pt; padding-left: 18pt; }
+  li { margin: 1.5pt 0; }
+  .sub { color: #555; font-size: 10pt; margin-bottom: 8pt; }
+  .grid { display: flex; gap: 12pt; }
+  .grid > div { flex: 1; }
+  .box { border: 1.5px solid #0b3d91; border-radius: 6pt; padding: 6pt 9pt; margin: 6pt 0; break-inside: avoid; }
+  .warn { border-color: #c0392b; background: #fdf1ef; }
+  .tip { border-color: #f2b705; background: #fff9e6; }
+  .say { font-style: italic; color: #333; border-left: 3px solid #0b3d91; padding-left: 7pt; margin: 4pt 0 6pt; }
+  .block { margin-bottom: 6pt; }
+  .block > p:first-child { break-after: avoid; }
+  .time { display: inline-block; background: #0b3d91; color: #fff; font-weight: bold; font-size: 9pt; padding: 1pt 6pt; border-radius: 8pt; margin-right: 5pt; }
+  table { border-collapse: collapse; width: 100%; margin: 5pt 0 8pt; }
+  th, td { border: 1px solid #888; padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #e8eef9; }
+  .tall td { height: 22pt; }
+  .page { break-before: page; }
+  .kid { font-size: 12pt; }
+  .kid h1 { font-size: 24pt; }
+  .kid h2 { font-size: 14pt; }
+  .line { border-bottom: 1px solid #888; height: 22pt; }
+  .drawbox { border: 1.5px dashed #888; height: 140pt; border-radius: 6pt; margin: 4pt 0 8pt; }
+  .small { font-size: 9pt; color: #555; }
+  .check li { list-style: "☐  "; }
+  svg text { font-family: "DejaVu Sans", Helvetica, sans-serif; }
+</style>
+</head>
+<body>
+
+<h1>Zap Lab · Lesson 1: Build a Flashlight</h1>
+<div class="sub">Coach plan · about 60 minutes · 2 to 3 kids · Topics: complete circuits, switches, voltage, current, resistance, meter reading, safety</div>
+
+<div class="grid">
+<div class="box">
+<h3 style="margin-top:2pt">By the end, kids can…</h3>
+<ul>
+  <li>Build a working circuit and explain “it needs a complete loop.”</li>
+  <li>Say what a switch does (opens and closes the loop).</li>
+  <li>Use the multimeter to measure <b>voltage</b> of a battery and <b>resistance</b> of a part.</li>
+  <li>Describe voltage as <b>push</b>, current as <b>flow</b>, resistance as <b>squeeze</b>.</li>
+  <li><i>Stretch:</i> see that more push gives more flow (Ohm’s law).</li>
+</ul>
+</div>
+<div class="box">
+<h3 style="margin-top:2pt">Before kids arrive (10 min)</h3>
+<ul class="check">
+  <li>Fresh AA batteries in the kit’s holder (plus 2 spares)</li>
+  <li>Test the bulb lights, so a dud doesn’t derail you</li>
+  <li>Multimeter on, test leads plugged in: black → <b>COM</b>, red → <b>VΩ</b></li>
+  <li>One worksheet per kid (last page), pencils</li>
+  <li>Small prize bowl (stickers, candy) for “Spark Points”</li>
+  <li>Optional: a real flashlight to take apart</li>
+  <li>Optional: resistors (100 Ω and 220 Ω) for the stretch</li>
+</ul>
+</div>
+</div>
+
+<div class="box warn">
+<b>Safety rules: say these out loud, have kids repeat them.</b>
+(1) We only use batteries. <b>Never</b> put anything in a wall outlet. Wall power can kill; batteries can’t hurt you.
+(2) Never connect a wire straight from one end of the battery to the other with nothing in between (a <b>short circuit</b>). The wire gets hot and the battery dies.
+(3) If anything gets hot or smells funny, let go and tell the coach.
+</div>
+
+<div class="box tip">
+<b>Running squirrely kids:</b> Award a <b>Spark Point</b> for good questions, safe work, and helping a teammate; cash in at the end. Give each kid a <b>job</b> and rotate every activity: <b>Builder</b> (hands on parts), <b>Meter Boss</b> (holds the probes), <b>Recorder</b> (writes it down). With 2 kids, the coach is Recorder. Keep talking to two minutes at a time; hands stay busy.
+</div>
+
+<h2>The plan</h2>
+
+<div class="block">
+<p><span class="time">0–5 min</span><b>Hook: the dark room.</b> Turn off the lights (or close the blinds). Hand out the kit pieces in a pile, no instructions.</p>
+<div class="say">“The power just went out and we need light. Your mission: use these parts to build a flashlight. You have 7 minutes. Go!”</div>
+</div>
+
+<div class="block">
+<p><span class="time">5–15 min</span><b>Challenge 1: Make it light.</b> Let them struggle a bit. If they’re stuck after 3 minutes, give one hint at a time:</p>
+<ol>
+  <li>“Where does the electricity come from? Where does it need to go?”</li>
+  <li>“Can you trace a path with your finger from one end of the battery, through the bulb, and back?”</li>
+  <li>“Does the bulb have two places to connect? Is something attached to both?”</li>
+</ol>
+<p>When it lights, celebrate loudly. Then ask: <b>“Unhook one wire. What happened? Why?”</b> Teach the big idea:</p>
+<div class="say">“Electricity only flows if there’s a complete loop, a <b>circuit</b>, from the battery, through the bulb, and back to the battery. Break the loop anywhere and it stops. A loop that’s complete is a <b>closed</b> circuit. A broken loop is an <b>open</b> circuit.”</div>
+</div>
+
+<div class="block">
+<p><span class="time">15–22 min</span><b>Challenge 2: Add an on/off switch.</b> “Real flashlights don’t make you unplug a wire. Add the switch.” Then ask:</p>
+<ul>
+  <li>“Does it matter where in the loop the switch goes?” (Let them try it on both sides of the bulb. It works either way: a loop is a loop.)</li>
+  <li>“When the switch is OFF, is the circuit open or closed?” (Open.)</li>
+</ul>
+<p><b>Draw it.</b> Have each kid draw their flashlight on the worksheet. Then show the real <b>schematic</b> symbols (worksheet, top of page) and redraw it the “engineer way.” Schematics are on the test.</p>
+<p class="small">Optional: take apart a real flashlight and find the battery, bulb, switch, and the metal strip that completes the loop.</p>
+</div>
+
+<div class="block">
+<p><span class="time">22–25 min</span><b>Wiggle break.</b> “Human circuit”: everyone holds hands in a circle. Coach is the battery and squeezes a hand to send a “pulse” around. One person lets go: open circuit, the pulse stops.</p>
+</div>
+
+<div class="block">
+<p><span class="time">25–30 min</span><b>Meet the multimeter.</b> Keep it short. Introduce the three big words with the water hose idea:</p>
+<table>
+<tr><th>Word</th><th>Kid meaning</th><th>Water hose</th><th>Unit</th><th>On the dial</th></tr>
+<tr><td><b>Voltage</b></td><td>The <b>push</b></td><td>How hard the faucet pushes</td><td>volts (V)</td><td>V with a straight line (DC)</td></tr>
+<tr><td><b>Current</b></td><td>The <b>flow</b></td><td>How much water flows through</td><td>amps (A), milliamps (mA)</td><td>A or mA</td></tr>
+<tr><td><b>Resistance</b></td><td>The <b>squeeze</b></td><td>Pinching the hose</td><td>ohms (Ω)</td><td>Ω</td></tr>
+</table>
+<p>Point out: black lead always goes in <b>COM</b>. Red lead goes in <b>VΩ</b> for almost everything.</p>
+</div>
+
+<div class="block">
+<p><span class="time">30–40 min</span><b>Challenge 3: Voltage hunt.</b> Dial to <b>DC volts</b> (V with a straight line; pick the 20 V range if your meter isn’t auto-ranging). Touch red to the battery’s + end and black to the − end. Record on the worksheet:</p>
+<ul>
+  <li>One AA battery (expect about <b>1.5 V</b>; a brand-new one reads a bit higher, like 1.6 V).</li>
+  <li>The whole battery holder (two AAs in a row: about <b>3 V</b>). <b>Ask:</b> “What do you notice?” Batteries in a row add their push.</li>
+  <li>A used or dead battery, if you have one. Lower voltage = weaker push.</li>
+  <li>Flip the probes. What changes? (A minus sign. The meter tells you which way the push goes.)</li>
+  <li>With the flashlight ON, touch the probes to the two sides of the bulb. Almost all the battery’s push is “used up” by the bulb.</li>
+</ul>
+<p><b>Spark Points</b> for whoever predicts closest before measuring.</p>
+</div>
+
+<div class="block">
+<p><span class="time">40–47 min</span><b>Challenge 4: Resistance hunt.</b> <b>Unhook the battery first</b>: resistance is only measured on parts with no power. Dial to <b>Ω</b>. Touch the probes together first (about 0 Ω: “no squeeze”). Then measure:</p>
+<ul>
+  <li>A wire (nearly 0 Ω).</li>
+  <li>The bulb, unplugged (a few ohms; record it).</li>
+  <li>The switch ON and OFF. ON is near 0; OFF shows “OL” or “1” (too much to measure, “open loop”).</li>
+  <li>Your own body: hold one probe in each hand and squeeze, then lick your fingers and try again. (Big number! Skin resists a lot. This is why batteries are safe and wall outlets are not: wall outlets push hard enough to get through.)</li>
+  <li>A thick pencil scribble on paper: measure the two ends of a short line and a long line. Longer line = more resistance.</li>
+</ul>
+</div>
+
+<div class="block">
+<p><span class="time">47–55 min</span><b>Challenge 5: Discover Ohm’s law (stretch, or start of Lesson 2).</b> Pick the version that fits your parts and the kids’ energy.</p>
+<p><b>Version A (no extra parts, quick).</b> Ask: “What happens to the bulb with one battery instead of two?” Try it (bridge the empty battery slot with a wire, <i>coach does this</i>). Dimmer! Less push → less flow. Then add the pencil line into the loop: dimmer again. More squeeze → less flow. Write on the board:</p>
+<div class="say" style="font-style:normal"><b>More push → more flow. More squeeze → less flow.</b> That’s Ohm’s law in words.</div>
+<p><b>Version B (with a 100 Ω resistor, measures numbers).</b> Current is the tricky one, so the coach sets it up. Move the red lead to the <b>mA</b> jack and set the dial to DC <b>mA</b> (200 mA range). The meter must go <b>in the loop</b> like a piece of wire (battery → resistor → meter → back to battery). Measure the current with 1 battery, then 2. Fill in the table on the worksheet. Expect about 15 mA and 30 mA:</p>
+<div class="say" style="font-style:normal">Double the push → double the flow. Volts ÷ amps is always the same number: the resistance! <b>V = I × R</b>.</div>
+<p class="small">Why a resistor and not the bulb? A bulb’s resistance goes up as it gets hot, so its numbers don’t line up neatly. That’s a great question for a curious kid, but it confuses the first try.</p>
+</div>
+
+<div class="box warn">
+<b>Protect your meter.</b> Never touch the probes across a battery while the red lead is in the <b>A</b> or <b>mA</b> jack. That’s a short circuit through the meter and will blow its fuse. <b>Always move the red lead back to VΩ when you’re done measuring current.</b> Make this the coach’s job for now.
+</div>
+
+<div class="block">
+<p><span class="time">55–60 min</span><b>Wrap-up and cash in.</b> Lightning round, 1 Spark Point per correct answer:</p>
+<ol>
+  <li>What does a circuit need to work? (A complete loop.)</li>
+  <li>What does a switch do? (Opens and closes the loop.)</li>
+  <li>Voltage is the ___, current is the ___, resistance is the ___. (Push, flow, squeeze.)</li>
+  <li>What does a battery’s voltage read? (About 1.5 V for an AA.)</li>
+  <li>Why don’t we play with wall outlets? (Much more push; it can get through your skin.)</li>
+</ol>
+<p><b>Take-home mission:</b> Find 3 things at home that use batteries. Look on the battery or label for the voltage and bring the numbers next week.</p>
+</div>
+
+<h2>Coach cheat sheet</h2>
+<table>
+<tr><th>If this happens…</th><th>Try this</th></tr>
+<tr><td>Bulb won’t light</td><td>Check every connection is tight; bulb screwed all the way in; battery facing the right way in the holder; swap bulb; check battery voltage with the meter (great teachable moment: “let’s troubleshoot like an engineer”).</td></tr>
+<tr><td>Meter shows “OL” or “1”</td><td>Number too big for the range, or the loop is open. Turn the dial up a range, or check the probes are touching metal.</td></tr>
+<tr><td>Meter shows a minus sign</td><td>Probes are backwards. Fine for learning; flip them.</td></tr>
+<tr><td>Current reads 0</td><td>The meter must be <i>in</i> the loop, the red lead in the mA jack, and the fuse may be blown (check by measuring resistance across the mA and COM jacks: should be near 0 Ω).</td></tr>
+<tr><td>Kids are bouncing off walls</td><td>Skip ahead to the next hands-on challenge; do the talking parts while they’re holding parts.</td></tr>
+</table>
+
+<!-- ======================= KID WORKSHEET ======================= -->
+<div class="page kid">
+<h1>⚡ Zap Lab Notebook · Lesson 1</h1>
+<p>Name: ______________________ &nbsp;&nbsp; Date: ____________ &nbsp;&nbsp; Spark Points: ______</p>
+
+<h2>Schematic symbols</h2>
+<svg width="100%" viewBox="0 0 640 110" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#111" stroke-width="2.5" fill="none">
+    <!-- battery cell -->
+    <line x1="20" y1="45" x2="60" y2="45"/><line x1="60" y1="25" x2="60" y2="65"/>
+    <line x1="72" y1="35" x2="72" y2="55" stroke-width="5"/><line x1="72" y1="45" x2="112" y2="45"/>
+    <!-- bulb -->
+    <line x1="180" y1="45" x2="205" y2="45"/><circle cx="225" cy="45" r="20"/>
+    <line x1="211" y1="31" x2="239" y2="59"/><line x1="239" y1="31" x2="211" y2="59"/>
+    <line x1="245" y1="45" x2="270" y2="45"/>
+    <!-- switch -->
+    <line x1="335" y1="45" x2="360" y2="45"/><circle cx="363" cy="45" r="3" fill="#111"/>
+    <line x1="363" y1="45" x2="398" y2="25"/><circle cx="403" cy="45" r="3" fill="#111"/>
+    <line x1="406" y1="45" x2="430" y2="45"/>
+    <!-- resistor -->
+    <polyline points="495,45 515,45 522,30 532,60 542,30 552,60 562,30 572,60 579,45 600,45"/>
+  </g>
+  <g font-size="15" fill="#111" text-anchor="middle">
+    <text x="55" y="22" font-size="13">+</text>
+    <text x="66" y="95">Battery</text><text x="225" y="95">Bulb (lamp)</text>
+    <text x="383" y="95">Switch (open)</text><text x="547" y="95">Resistor</text>
+  </g>
+</svg>
+<p class="small">The long line on the battery is the <b>+</b> end. Wires are straight lines.</p>
+
+<h2>My flashlight</h2>
+<div class="grid">
+  <div><b>Picture drawing</b><div class="drawbox"></div></div>
+  <div><b>Schematic drawing</b><div class="drawbox"></div></div>
+</div>
+<p>A circuit only works if it makes a complete ______________.</p>
+<p>When the switch is OFF, the circuit is ______________ (open / closed).</p>
+
+<h2>Voltage hunt (dial on DC V)</h2>
+<table class="tall">
+<tr><th style="width:42%">What I measured</th><th>My guess (V)</th><th>Meter says (V)</th></tr>
+<tr><td>One AA battery</td><td></td><td></td></tr>
+<tr><td>Two AA batteries in the holder</td><td></td><td></td></tr>
+<tr><td>Old or used battery</td><td></td><td></td></tr>
+<tr><td>Across the bulb, light ON</td><td></td><td></td></tr>
+</table>
+</div>
+
+<div class="page kid">
+<h2>Resistance hunt (battery unhooked! dial on Ω)</h2>
+<table class="tall">
+<tr><th style="width:42%">What I measured</th><th>My guess: big or small?</th><th>Meter says (Ω)</th></tr>
+<tr><td>Probes touching each other</td><td></td><td></td></tr>
+<tr><td>A wire</td><td></td><td></td></tr>
+<tr><td>The bulb</td><td></td><td></td></tr>
+<tr><td>Switch ON</td><td></td><td></td></tr>
+<tr><td>Switch OFF</td><td></td><td></td></tr>
+<tr><td>Me (dry hands)</td><td></td><td></td></tr>
+<tr><td>Me (wet fingers)</td><td></td><td></td></tr>
+<tr><td>Short pencil line</td><td></td><td></td></tr>
+<tr><td>Long pencil line</td><td></td><td></td></tr>
+</table>
+
+<h2>Ohm’s law detective</h2>
+<p>Resistor: __________ Ω</p>
+<table class="tall">
+<tr><th>Batteries</th><th>Voltage, the push (V)</th><th>Current, the flow (mA)</th><th>Volts ÷ amps = ?</th></tr>
+<tr><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td></tr>
+</table>
+<p class="small">To turn mA into amps, divide by 1000. Example: 15 mA = 0.015 A.</p>
+<p>When I doubled the push, the flow ________________________________.</p>
+<p>More squeeze (resistance) makes the flow ________________________________.</p>
+
+<p style="margin-top:8pt"><b>Remember:</b> Voltage is the <b>push</b> (volts, V). Current is the <b>flow</b> (amps, A). Resistance is the <b>squeeze</b> (ohms, Ω).</p>
+
+<h2>Take-home mission</h2>
+<p>Find 3 things at home that use batteries. Write the voltage from the battery or label.</p>
+<p>1. ______________________ ______ V<br>2. ______________________ ______ V<br>3. ______________________ ______ V</p>
+</div>
+
+</body>
+</html>
