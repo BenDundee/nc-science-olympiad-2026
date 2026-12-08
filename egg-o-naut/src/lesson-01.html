@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Egg-O-Naut Lesson 1</title>
+<style>
+  @page { size: Letter; margin: 0.55in 0.6in; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Helvetica, Arial, sans-serif; font-size: 10pt; line-height: 1.32; color: #1d1d1f; margin: 0; }
+  h1 { font-size: 21pt; margin: 0 0 2pt; color: #12355b; }
+  h2 { font-size: 13pt; margin: 14pt 0 5pt; color: #12355b; border-bottom: 2px solid #e8702a; padding-bottom: 2pt; }
+  h3 { font-size: 11pt; margin: 10pt 0 3pt; }
+  p { margin: 3pt 0 5pt; }
+  ul, ol { margin: 3pt 0 6pt; padding-left: 18pt; }
+  li { margin: 1.5pt 0; }
+  .sub { color: #555; font-size: 10pt; margin-bottom: 8pt; }
+  .grid { display: flex; gap: 12pt; }
+  .grid > div { flex: 1; }
+  .box { border: 1.5px solid #12355b; border-radius: 6pt; padding: 6pt 9pt; margin: 6pt 0; break-inside: avoid; }
+  .warn { border-color: #c0392b; background: #fdf1ef; }
+  .tip { border-color: #e8702a; background: #fff4ec; }
+  .say { font-style: italic; color: #333; border-left: 3px solid #12355b; padding-left: 7pt; margin: 4pt 0 6pt; }
+  .block { margin-bottom: 6pt; }
+  .block > p:first-child { break-after: avoid; }
+  .time { display: inline-block; background: #12355b; color: #fff; font-weight: bold; font-size: 9pt; padding: 1pt 6pt; border-radius: 8pt; margin-right: 5pt; }
+  table { border-collapse: collapse; width: 100%; margin: 5pt 0 8pt; }
+  th, td { border: 1px solid #888; padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #e9eff6; }
+  .tall td { height: 22pt; }
+  .page { break-before: page; }
+  .kid { font-size: 11.5pt; }
+  .kid h1 { font-size: 23pt; }
+  .kid h2 { font-size: 14pt; }
+  .drawbox { border: 1.5px dashed #888; height: 120pt; border-radius: 6pt; margin: 4pt 0 8pt; }
+  .small { font-size: 9pt; color: #555; }
+  .check li { list-style: "☐  "; }
+  .cards { display: flex; flex-wrap: wrap; gap: 6pt; }
+  .card { width: calc(50% - 3pt); border: 1.5px solid #12355b; border-radius: 6pt; padding: 5pt 7pt; break-inside: avoid; font-size: 10.5pt; }
+  .card b.n { color: #e8702a; }
+  .card .opts { margin-top: 4pt; font-size: 10pt; }
+  .card .why { border-bottom: 1px solid #888; height: 16pt; }
+  svg text { font-family: "DejaVu Sans", Helvetica, sans-serif; }
+</style>
+</head>
+<body>
+
+<h1>Egg-O-Naut · Lesson 1: Mission Briefing</h1>
+<div class="sub">Coach plan · about 60 minutes · 2 kids (6th grade) · Loop steps: Ask and Research, plus a first full mini loop · Indoors, no launcher needed</div>
+
+<div class="grid">
+<div class="box">
+<h3 style="margin-top:2pt">By the end, kids can…</h3>
+<ul>
+  <li>Name the build-measure-learn loop and say why we’ll go around it every week.</li>
+  <li>Spot a rule-breaking rocket and say whether it’s <b>not launched</b> or <b>−5 seconds</b>.</li>
+  <li>Explain how the event is scored, and why the <b>parachute and the +10 / +5 bonuses</b> matter more than height.</li>
+  <li>Explain in their own words: the rocket goes up by pushing water down (Newton’s third law), and a bigger parachute means more time in the air.</li>
+</ul>
+</div>
+<div class="box">
+<h3 style="margin-top:2pt">Before kids arrive (15 min)</h3>
+<ul class="check">
+  <li>Floor covered (tarp or trash bags), paper towels, a trash can</li>
+  <li><b>Egg Lander kits</b> ×2: 4 sheets of paper, 1 m of masking tape, 6 straws, 2 plastic cups, a few cotton balls, 1 raw egg (plus 2 spare eggs each)</li>
+  <li>A step stool or chair to drop from (about 2 m with arm up)</li>
+  <li><b>Balloon rocket:</b> 5 m string tied across the room, 2 straws on it, balloons, tape</li>
+  <li><b>Parachute race:</b> trash bag, scissors, string, 2 lumps of clay the same size (about 50 g), coffee filter</li>
+  <li>3 stopwatches (phones are fine), tape measure</li>
+  <li>Rocket Inspector cards (cut from the kid pages, or just use the page)</li>
+  <li>Your Z87+ safety glasses to show off; one notebook packet per kid; pencils</li>
+  <li>Whiteboard; poster board for the <b>Record Board</b></li>
+</ul>
+</div>
+</div>
+
+<div class="box warn">
+<b>Safety today.</b> Only the coach stands on the stool or chair. Drop zone stays clear until the coach says “drop.” Wash hands after handling raw eggs. Balloons: no popping near faces. Next time we launch, <b>Z87+ glasses are on, every launch, no exceptions</b>. Show them today and say: “These are our ticket in. No glasses, no launch, at practice or at the tournament.”
+</div>
+
+<div class="box tip">
+<b>Running squirrely kids:</b> Hands busy first, talking second, and never more than 2 minutes at a time. Everything today is a contest against a prediction. Start the <b>Record Board</b> today (highest egg drop survived, longest parachute time) and give each kid a <b>job</b> that rotates: <b>Builder</b>, <b>Launch Boss</b> (countdown, safety), <b>Data Boss</b> (stopwatch, writes it down).
+</div>
+
+<h2>The plan</h2>
+
+<div class="block">
+<p><span class="time">0–12 min</span><b>Hook: Egg Lander speed build.</b> No introduction. Hand each kid a kit and an egg.</p>
+<div class="say">“NASA needs to land an astronaut. Your astronaut is this egg. You have 6 minutes and only these parts to build something that keeps it alive when I drop it from up here. Go!”</div>
+<p>Call time at 6 minutes. Before each drop, each kid writes a <b>prediction</b> on their notebook page (survive or splat?). Coach drops from about 2 m, same height for both. Check the eggs over a paper towel: <b>a wet spot means cracked</b>, exactly how the judges check. Most first designs fail. That’s the point.</p>
+</div>
+
+<div class="block">
+<p><span class="time">12–17 min</span><b>The loop.</b> Draw the loop on the whiteboard (it’s also on their notebook page).</p>
+<div class="say">“You just did two steps engineers do: you <b>built</b> something and you <b>tested</b> it. Most people stop there. Real engineers <b>learn</b> from the test, change one thing, and go again. Build, measure, learn, around and around. Last year our rocket worked, but we only went around once. This year we go around every single week, and our rocket gets better every time.”</div>
+<p>Ask: “What would you change about your Egg Lander?” Have them write it down. <b>Don’t let them fix it yet.</b> They get to at the end.</p>
+</div>
+
+<div class="block">
+<p><span class="time">17–29 min</span><b>Ask: what are the rules? Rocket Inspector.</b> Quick 2-minute version of the event first:</p>
+<div class="say">“The real event: we build up to two rockets from 2-liter soda bottles. At the tournament they get filled with water and pumped up to 75 psi. A raw egg rides inside. The longer it stays in the air, the better. Bonus time if the egg part comes off and lands on its own, and bonus time if the egg survives. But first, a rocket has to pass inspection.”</div>
+<p>Kids are the inspectors. For each card on their page, they mark <b>Flies</b>, <b>Flies, −5 s</b>, or <b>Not launched</b>, and say which rule. Make it a race: a point for each right answer, a bonus point for naming the rule. Answers:</p>
+<table>
+<tr><th>Card</th><th>Verdict</th><th>Rule (README)</th></tr>
+<tr><td>1. Spike nose</td><td>Not launched</td><td>Nose must be blunt or rounded. Bottle-cap test.</td></tr>
+<tr><td>2. Fins 2 cm above the opening</td><td>−5 s</td><td>Nothing within 5 cm of the opening, so the launcher can grab it.</td></tr>
+<tr><td>3. Egg taped in</td><td>−5 s</td><td>Nothing stuck to the egg; it must come out easily.</td></tr>
+<tr><td>4. Coke bottle, label thrown away</td><td>Not launched</td><td>Missing label. Also: use Pepsi or Great Value bottles so it fits the launcher.</td></tr>
+<tr><td>5. Fins hot-glued to the bottle</td><td>Not launched</td><td>Pressure bottle can’t be altered. <b>Tape only</b> on that bottle.</td></tr>
+<tr><td>6. Paper-clip nose weight</td><td>Not launched</td><td>No metal anywhere.</td></tr>
+<tr><td>7. Stretched rubber band to pop the nose</td><td>Not launched</td><td>Stored energy must be “relaxed” (lowest energy) at launch.</td></tr>
+<tr><td>8. Fins from a store-bought rocket kit</td><td>−5 s</td><td>No toy or professional rocket parts.</td></tr>
+<tr><td>9. The good one</td><td>Flies!</td><td>Pepsi bottle, label on, fins 8 cm up, tennis-ball nose, foam cradle, orange capsule, chute.</td></tr>
+</table>
+<p class="small">Why it matters: “Not launched” means zero. One rule mistake erases weeks of work. Point out that the “−5 s” rules are small, and the “not launched” rules are all about safety.</p>
+</div>
+
+<div class="block">
+<p><span class="time">29–31 min</span><b>Wiggle break: human rocket.</b> Everyone crouches. Coach “pumps” (counts to 75 by fives). At “launch!” everyone jumps as high as they can and then floats down slowly with arms out like a parachute. Slowest floater wins.</p>
+</div>
+
+<div class="block">
+<p><span class="time">31–39 min</span><b>Research 1: How does a water rocket go up? Balloon rocket.</b> Tape a balloon under a straw on the string. Let go. Then ask:</p>
+<ul>
+  <li>“Air goes out the back. Which way does the balloon go?” Opposite. <b>Newton’s third law:</b> push stuff out the back, you get pushed forward.</li>
+  <li><b>Predict, then race:</b> a half-blown balloon vs. a fully blown balloon. Measure distance with the tape measure. More squeezed air = more push = farther.</li>
+  <li>Connect it: “Our rocket is a bottle of squeezed air. The air shoves water out of the bottom, and the water shoves the rocket up. Water is heavier than air, so it gives a much bigger kick. But too much water is too heavy to lift. We’ll find the best amount by testing in a few weeks.”</li>
+</ul>
+</div>
+
+<div class="block">
+<p><span class="time">39–48 min</span><b>Research 2: How do we win? Parachute race.</b> This is the most important idea of the day.</p>
+<div class="say">“The score is how many seconds the egg is in the air. The rocket only goes up for about two seconds. So where do all the seconds come from?” (Coming down!)</div>
+<ol>
+  <li>Drop a lump of clay from 2 m. Three timers, take the middle time. (Under a second.)</li>
+  <li>Kids quickly make two parachutes from the trash bag: a small one (about 30 cm across) and a big one (about 60 cm). 4 strings, tape the corners, tie the strings to the clay.</li>
+  <li><b>Predict</b> each time, then drop each three times. Record the middle time on their page.</li>
+  <li>Big idea: <b>bigger parachute = more air pushing up = slower fall = more seconds = more points.</b> And a softer landing for the egg.</li>
+</ol>
+<p class="small">If time is short, skip making chutes and drop a crumpled coffee filter vs. a flat one. Same idea.</p>
+</div>
+
+<div class="block">
+<p><span class="time">48–52 min</span><b>Score math.</b> Kids work the 4-team score problem on their page. Answers: Team Rocket 18.42 (8.42 + 10), Team Blastoff 19.10 (14.10 + 5), Team Zoom 16.50 (6.50 + 10 + 5 − 5), Team Turbo: not launched (metal), no score. <b>Team Blastoff wins.</b> Ask: “What’s worth more, the egg part coming off on its own or 5 more seconds of flying?” (Separation, +10.) “What’s the worst thing that can happen?” (Not launched.)</p>
+</div>
+
+<div class="block">
+<p><span class="time">52–58 min</span><b>Close the loop: Egg Lander v2.</b> Each kid makes the <b>one change</b> they wrote down, gets a fresh egg, predicts, and drops again from the same height. If it survives, go higher. Put the highest survived drop on the <b>Record Board</b>.</p>
+<div class="say">“That’s one full trip around the loop: build, measure, learn, build again. Did it get better? That’s what we do every week from now on.”</div>
+</div>
+
+<div class="block">
+<p><span class="time">58–60 min</span><b>Wrap-up and take-home.</b> Lightning round: What’s the launch pressure? (75 psi.) What glasses do we need? (Z87+.) Name a rule that gets a rocket not launched. Where do most of the seconds come from? (Coming down.) Then hand out the <b>Design Scavenger Hunt</b>:</p>
+<div class="say">“Your mission: find two egg rockets on YouTube or online. Use the checklist to inspect them like you did today. Some of the ones you find will break our rules. Next week, you each get 60 seconds to pitch the best idea, and we pick our first design and start building.”</div>
+<p class="small">Search ideas to give them: “egg rocket 2 liter parachute,” “egg-o-naut science olympiad,” “water rocket egg capsule,” “water rocket parachute deploy.” Remind them: different color for the egg capsule part, and the bottle that holds the pressure can only have tape on it.</p>
+</div>
+
+<h2>Coach cheat sheet</h2>
+<table>
+<tr><th>If this happens…</th><th>Try this</th></tr>
+<tr><td>Both eggs survive the first drop</td><td>Great! Go higher (coach on a ladder, adult holding it) until one fails. The Record Board is “highest drop survived.”</td></tr>
+<tr><td>Kids want to argue about a Rocket Inspector card</td><td>Good! Open the README’s safety table and read the rule. That’s exactly the habit we want: the rules are the answer.</td></tr>
+<tr><td>Parachute won’t open</td><td>Shorten the strings a bit, make them equal length, and drop it already open from above your head. Tell them: “This is the number one failure at the real event. We’ll spend a whole week on it.”</td></tr>
+<tr><td>“Why can’t we just make it go really high?”</td><td>Higher helps, but only a little: the README’s table shows the whole trip up is about 2 seconds. A good parachute adds 10 or more.</td></tr>
+<tr><td>“Why 75 psi?”</td><td>That’s about 5 times the air pressure around us, squeezed into the bottle. The first push at launch is about as strong as one of you standing on it. That’s why the bottle has to be perfect and why we stand back.</td></tr>
+<tr><td>Kids are bouncing off walls</td><td>Jump to the next hands-on part; do the talking while they hold the parachute or the balloon.</td></tr>
+</table>
+
+<h2>Why this order</h2>
+<p class="small">The organizers’ loop starts with <b>Ask</b> (rules) and <b>Research</b>, but 6th graders after school learn rules faster from a game than a lecture, and physics faster from a contest than a slide. The Egg Lander gives them a failure in the first 10 minutes and a fix at the end, so they feel the loop before they hear about it. The scavenger hunt is guided (a checklist, not open browsing) so they come back next week with designs already checked against our rules, and week 2 can go straight to picking a baseline and building it.</p>
+
+<!-- ======================= KID NOTEBOOK ======================= -->
+<div class="page kid">
+<h1>🥚🚀 Egg-O-Naut Notebook · Lesson 1</h1>
+<p>Name: ______________________ &nbsp;&nbsp; Date: ____________ &nbsp;&nbsp; Job today: ______________</p>
+
+<h2>Our loop: Build → Measure → Learn</h2>
+<svg width="100%" viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="320" cy="115" r="88" fill="none" stroke="#8fbf3f" stroke-width="7"/>
+  <g font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">
+    <circle cx="320" cy="27" r="30" fill="#5b88b5"/><text x="320" y="31">ASK</text>
+    <circle cx="389" cy="60" r="30" fill="#5b88b5"/><text x="389" y="57">RE-</text><text x="389" y="70">SEARCH</text>
+    <circle cx="406" cy="135" r="30" fill="#5b88b5"/><text x="406" y="139">IMAGINE</text>
+    <circle cx="358" cy="195" r="30" fill="#5b88b5"/><text x="358" y="199">PLAN</text>
+    <circle cx="282" cy="195" r="30" fill="#5b88b5"/><text x="282" y="199">CREATE</text>
+    <circle cx="234" cy="135" r="30" fill="#5b88b5"/><text x="234" y="139">TEST</text>
+    <circle cx="251" cy="60" r="30" fill="#5b88b5"/><text x="251" y="64">IMPROVE</text>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#12355b" text-anchor="middle">
+    <text x="320" y="110">Go around</text><text x="320" y="127">every week!</text>
+  </g>
+  <g font-size="13" fill="#12355b">
+    <text x="455" y="60">LEARN = Ask, Research,</text>
+    <text x="455" y="77">Imagine, Plan, Improve</text>
+    <text x="455" y="130">BUILD = Create</text>
+    <text x="455" y="185">MEASURE = Test</text>
+  </g>
+  <g font-size="12" fill="#555">
+    <text x="10" y="60">Change ONE thing</text><text x="10" y="76">at a time.</text>
+    <text x="10" y="135">Predict before</text><text x="10" y="151">every test.</text>
+    <text x="10" y="200">Write it ALL down.</text>
+  </g>
+</svg>
+
+<h2>Egg Lander</h2>
+<div class="grid">
+  <div><b>Version 1 sketch</b><div class="drawbox"></div></div>
+  <div><b>Version 2 sketch</b><div class="drawbox"></div></div>
+</div>
+<table class="tall">
+<tr><th></th><th>Drop height</th><th>My prediction (survive / splat)</th><th>What happened</th></tr>
+<tr><td><b>v1</b></td><td></td><td></td><td></td></tr>
+<tr><td><b>v2</b></td><td></td><td></td><td></td></tr>
+</table>
+<p>The ONE thing I changed for v2: _____________________________________________</p>
+<p>Did it get better? Why? _____________________________________________________</p>
+</div>
+
+<div class="page kid">
+<h2>Rocket Inspector</h2>
+<p>Circle one for each rocket, then write the rule. <b>Not launched</b> = zero points!</p>
+<div class="cards">
+  <div class="card"><b class="n">1.</b> The nose cone is a bottle top cut into a sharp spike.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card"><b class="n">2.</b> Fins are taped on just 2 cm above the bottle opening.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card"><b class="n">3.</b> The egg is wrapped in duct tape so it can’t move.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card"><b class="n">4.</b> A 2 L Coke bottle. The label was peeled off and thrown away.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card"><b class="n">5.</b> Fins are hot-glued onto the bottle that holds the air pressure.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card"><b class="n">6.</b> Three paper clips in the nose add weight so it flies straight.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card"><b class="n">7.</b> A stretched rubber band is set to pop the nose off.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card"><b class="n">8.</b> The fins came from a store-bought model rocket kit.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+  <div class="card" style="width:100%"><b class="n">9.</b> A 2 L Pepsi bottle with the label on. Three plastic fins taped 8 cm above the opening. A tennis-ball nose. The egg sits loose in a foam cradle inside an orange capsule with a parachute.<div class="opts">Flies &nbsp;·&nbsp; Flies, −5 s &nbsp;·&nbsp; Not launched</div><div class="why"></div></div>
+</div>
+
+<h2>Balloon rocket</h2>
+<table class="tall">
+<tr><th>Balloon</th><th>My prediction (m)</th><th>Distance (m)</th></tr>
+<tr><td>Half full</td><td></td><td></td></tr>
+<tr><td>All the way full</td><td></td><td></td></tr>
+</table>
+<p>Air goes out the back, so the balloon goes ______________. That’s Newton’s ______ law.</p>
+</div>
+
+<div class="page kid">
+<h2>Parachute race (drop from ______ m)</h2>
+<table class="tall">
+<tr><th>What we dropped</th><th>My prediction (s)</th><th>Timer 1</th><th>Timer 2</th><th>Timer 3</th><th>Middle time</th></tr>
+<tr><td>Clay, no chute</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Small chute (__ cm)</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Big chute (__ cm)</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+<p class="small">The judges use three timers and take the <b>middle</b> one. So do we.</p>
+<p>A bigger parachute makes the fall ____________, which means ____________ points.</p>
+
+<h2>Score math: who wins?</h2>
+<p><b>Score = seconds in the air + 10 if the egg part comes off on its own + 5 if the egg survives − 5 for each small rule mistake.</b> A safety rule mistake means the rocket is <b>not launched</b>.</p>
+<table class="tall">
+<tr><th>Team</th><th>Time in air</th><th>Egg part came off?</th><th>Egg survived?</th><th>Rule mistakes</th><th>Score</th></tr>
+<tr><td>Rocket</td><td>8.42 s</td><td>Yes</td><td>No</td><td>None</td><td></td></tr>
+<tr><td>Blastoff</td><td>14.10 s</td><td>No</td><td>Yes</td><td>None</td><td></td></tr>
+<tr><td>Zoom</td><td>6.50 s</td><td>Yes</td><td>Yes</td><td>Fins too low (−5)</td><td></td></tr>
+<tr><td>Turbo</td><td>(would be 22 s)</td><td>Yes</td><td>Yes</td><td>Metal nose weight</td><td></td></tr>
+</table>
+<p>The winner is Team ______________. What’s worth more: the egg part coming off, or 5 more seconds of flying? ______________</p>
+
+</div>
+
+<div class="page kid">
+<h1>🔎 Design Scavenger Hunt</h1>
+<p>Name: ______________________ &nbsp;&nbsp; Due: next practice</p>
+<h2>Take-home mission</h2>
+<p>Find <b>two</b> egg rockets online (try “egg rocket 2 liter parachute” or “water rocket egg capsule”). Inspect them like a judge.</p>
+<table>
+<tr><th style="width:46%">Inspector checklist</th><th>Design A</th><th>Design B</th></tr>
+<tr><td>Where I found it (site or video name)</td><td></td><td></td></tr>
+<tr><td>Nose is blunt or round?</td><td></td><td></td></tr>
+<tr><td>Nothing within 5 cm of the opening?</td><td></td><td></td></tr>
+<tr><td>No metal? Only tape on the pressure bottle?</td><td></td><td></td></tr>
+<tr><td>Does the egg part come off on its own? (+10)</td><td></td><td></td></tr>
+<tr><td>Parachute? How does it get out?</td><td></td><td></td></tr>
+<tr><td>How is the egg protected?</td><td></td><td></td></tr>
+<tr><td>Does it look simple enough to build in one practice?</td><td></td><td></td></tr>
+<tr><td><b>One idea I want to steal</b></td><td></td><td></td></tr>
+</table>
+<h2>Sketch my favorite</h2>
+<div class="drawbox" style="height:200pt"></div>
+<p>Next week you get <b>60 seconds</b> to pitch it!</p>
+</div>
+
+</body>
+</html>
