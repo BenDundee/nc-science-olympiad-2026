@@ -50,7 +50,7 @@ Letters are rule 9 items (see the README).
 | 45–55 | **Quiz** | 8–10 questions: about two-thirds on today's zone and one-third on review. Partners take it together, then score it right away. |
 | 55–60 | **Wrap and homework** | Update the Sub Tracker, hand out the animal cards for homework. |
 
-**Blue Planet clips** (marked 📺) are optional. Each is a few minutes and can replace the hook, or stretch a wiggle break into a "watch and spot the adaptation" break. Clip descriptions are from the episode summaries, not checked timestamps, so cue them up ahead of time. *Blue Planet* (2001) and *Blue Planet II* (2017) are both used.
+**Video clips** (marked 📺) are optional. Each is a few minutes and can replace the hook, or stretch a wiggle break into a "watch and spot the adaptation" break. Sources: *Blue Planet* (2001) and *Blue Planet II* (2017), *Our Planet* (Netflix), and free YouTube videos. Every YouTube link below was checked (title and channel). Streaming scenes come from episode guides, not checked timestamps, so cue them up ahead of time. Netflix posts some *Our Planet* episodes free on its YouTube channel.
 
 ### Homework (about 15 minutes a week)
 
@@ -138,7 +138,7 @@ Each lesson gets its own printable PDF in [lessons/](lessons/), made a week or s
 - **Wiggle: Zone Elevator (5):** The coach calls a zone, by either name. Kids show its depth with their bodies: reach up on tiptoes (sunlight), stand (twilight), crouch (midnight), sit (abyss), lie flat (trench). Speed it up, then switch to calling depths in meters.
 - **Binder (15):** **Zone Map** template, a cross-section with the shore on the left. Label all eight zones with both names and depth ranges. Start the **glossary**: *epipelagic, pelagic, zone, abiotic.* Set up the binder tabs.
 - **Quiz (8):** Matching (scientific ↔ common names), order the zones top to bottom, true/false on depths.
-- 📺 **Optional:** *Blue Planet II*, "One Ocean," opening sequence (big-picture tour of the ocean). Or *Blue Planet*, "Ocean World."
+- 📺 **Optional:** SciShow Kids, "Let's Learn the Ocean Zones!" (3:41): <https://www.youtube.com/watch?v=fHVE4B-UjmM>. Words By Zoey, "How Deep Does the Ocean Go? Ocean Zones for Kids" (on the NCSO list): <https://www.youtube.com/watch?v=ImWadswXH-M>. BBC News, "Mariana Trench: Record-breaking journey to the bottom of the ocean": <https://www.youtube.com/watch?v=LKXvdyNz6L8>. Streaming: *Blue Planet II*, "One Ocean," opening tour, or *Blue Planet*, "Ocean World."
 - **Homework:** Animal cards for the sunlight zone (split between kids). Flash cards for both zone names.
 
 ---
@@ -154,7 +154,7 @@ Each lesson gets its own printable PDF in [lessons/](lessons/), made a week or s
 - **Wiggle: Shark and Countershade (5):** Make paper fish with a dark top and a light belly. One kid is the "shark below" looking up at a bright window, the other is the "bird above" looking down at a dark floor. Which side hides the fish? Then a running tag game: the shark tags anyone who isn't holding their fish the right way up.
 - **Binder (15):** **Epipelagic Zone Page.** Add glossary words: *photosynthesis, plankton, countershading, streamlined.*
 - **Quiz (10):** 6 on the sunlight zone, 3 review (names, order).
-- 📺 **Optional:** *Blue Planet II*, "Big Blue" (open-ocean hunters: yellowfin tuna, sailfish, dolphins) or "Coral Reefs" (clownfish carrying a shell to lay eggs; green turtles cleaned by reef fish).
+- 📺 **Optional:** *Blue Planet II*, "Big Blue" (open-ocean hunters: yellowfin tuna, sailfish, dolphins) or "Coral Reefs" (clownfish carrying a shell to lay eggs; green turtles cleaned by reef fish). *Our Planet*, "Coastal Seas" (Netflix): giant trevallies and mobula rays, reef sharks and cleaner wrasse. *Our Planet*, "The High Seas" (Netflix; full episode free on Netflix's YouTube: <https://www.youtube.com/watch?v=9FqwhW0B3tY>): phytoplankton at the base of the food web, bluefin tuna hunting anchovies.
 - **Homework:** Twilight-zone animal cards.
 
 ---
@@ -169,7 +169,7 @@ Each lesson gets its own printable PDF in [lessons/](lessons/), made a week or s
 - **Wiggle: Vertical Migration game (7):** One end of the room is the "surface" with a bucket of pom-pom food. The other end is the "deep." When the coach calls **"night!"**, kids swim up and grab one pom-pom at a time. When the coach calls **"day!"**, they race back down. Anyone caught at the surface in daytime gets tagged by the "tuna" (the coach). Count food at the end. Then ask: why not stay at the surface all the time? Why not stay deep?
 - **Binder (15):** **Mesopelagic Zone Page** and the **Vertical Migration** diagram (day vs. night, with arrows and animals). Glossary: *bioluminescence, counter-illumination, vertical migration, thermocline, predator, prey.*
 - **Quiz (10):** 6 new (including one "label the migration diagram"), 3 review.
-- 📺 **Optional:** *Blue Planet II*, "The Deep": Humboldt squid hunting lanternfish at night, the barreleye and cockeyed squid (eyes adapted to darkness). Or "Big Blue": spinner dolphins chasing lanternfish, which is vertical migration from the hunter's side.
+- 📺 **Optional:** MBARI, "Where does the largest animal migration on Earth happen? The ocean's twilight zone": <https://www.youtube.com/watch?v=2I30c2Tjo8M>. Monterey Bay Aquarium, "The Greatest Animal Migration On Earth Happens Every Night In The Ocean!": <https://www.youtube.com/watch?v=4LrD-r0K_O0>. MBARI, the barreleye (transparent head, tube eyes): <https://www.youtube.com/watch?v=RM9o4VnfHJU>. Streaming: *Blue Planet II*, "The Deep" (Humboldt squid hunting lanternfish at night; barreleye and cockeyed squid) or "Big Blue" (spinner dolphins chasing lanternfish). *Our Planet*, "The High Seas" also has spinner dolphins and tuna chasing lanternfish, plus a twilight-zone segment with oarfish and anglerfish.
 - **Homework:** Midnight-zone animal cards.
 
 ---
@@ -185,7 +185,7 @@ Each lesson gets its own printable PDF in [lessons/](lessons/), made a week or s
 - **Wiggle: Anglerfish Lure (5):** Dim the lights. The coach (or a kid) is the anglerfish, holding a glow stick lure on a string. The other kid is a hungry fish who must "swim" toward the light with eyes half-closed. The anglerfish says "chomp" when the fish gets close. Swap roles. Then: why does the anglerfish wait instead of chase? To save energy, because food is rare.
 - **Binder (15):** **Bathypelagic Zone Page.** Glossary: *lure, adaptation, metabolism, scavenger.*
 - **Quiz (10):** 6 new, 4 review (twilight zone, migration).
-- 📺 **Optional:** *Blue Planet II*, "The Deep": anglerfish and dragonfish luring prey; fangtooths. Or *Blue Planet*, "The Deep": the hairy anglerfish (first ever filmed).
+- 📺 **Optional:** CNN, "Elusive Black Seadevil gets close up" (a living anglerfish, filmed by MBARI): <https://www.youtube.com/watch?v=6iOpFz7YYmM>. "Fishing in the deep: observations of a deep-sea anglerfish" (Ocean 180 Video Challenge): <https://www.youtube.com/watch?v=kCZFEiJ-7TI>. Gulper eel explainer (from the organizers' slides): <https://www.youtube.com/watch?v=7vgryR_Wxrs>. Streaming: *Blue Planet II*, "The Deep" (anglerfish and dragonfish luring prey; fangtooths) or *Blue Planet*, "The Deep" (the hairy anglerfish, first ever filmed).
 - **Homework:** Abyss animal cards.
 
 ---
@@ -201,7 +201,7 @@ Each lesson gets its own printable PDF in [lessons/](lessons/), made a week or s
 - **Wiggle: Slow-Motion Abyss (5):** Everything in the abyss is slow because it's cold and food is scarce. Kids move in super slow motion to grab a "marine snow" pom-pom. Then they stand like a **tripod fish**, balancing on two feet and one hand, waiting for food to drift by. Who can hold it longest?
 - **Binder (15):** **Abyssopelagic Zone Page.** Glossary: *marine snow, whale fall, sediment, abyss, echinoderm.*
 - **Quiz (10):** 6 new, 4 review.
-- 📺 **Optional:** *Blue Planet II*, "The Deep": a sperm whale carcass with sixgill sharks, spider crabs, and bone-eating Osedax worms. Or *Blue Planet*, "The Deep": hagfish and a sleeper shark on a gray whale carcass, and echinoderms on the sea floor at about 4,000 m.
+- 📺 **Optional:** Nautilus Live, "Baleen Whale Fall Becomes a Deep Sea Banquet at Davidson Seamount": <https://www.youtube.com/watch?v=fFtcK1cK1ro>. Streaming: *Blue Planet II*, "The Deep" (a sperm whale carcass with sixgill sharks, spider crabs, and bone-eating Osedax worms) or *Blue Planet*, "The Deep" (hagfish and a sleeper shark on a gray whale carcass; echinoderms on the sea floor at about 4,000 m).
 - **Homework:** Trench animal cards. Pressure question to think about: "Why don't deep fish get crushed?"
 
 ---
@@ -220,7 +220,7 @@ This is the extra session Ben added, so pressure gets a full lesson.
 - **Wiggle: Zone Sign Dash (5):** Tape the eight zone signs around the room, showing the scientific name on some and the common name on others. The coach calls a depth ("5,000 meters!"), an animal ("tripod fish!"), or a fact ("no light, about 4 °C!"). Kids run to the right sign.
 - **Binder (15):** **Hadalpelagic Zone Page**, plus a "Pressure Facts" box. Glossary: *pressure, atmosphere, trench, chemosynthesis, ROV, submersible.*
 - **Quiz (8):** 5 new, 3 review.
-- 📺 **Optional:** *Blue Planet II*, "The Deep": snailfish in the Mariana Trench; Gulf of Mexico brine pools. Or *Blue Planet*, "The Deep": fish at the bottom of the Mariana Trench. Also the Deepsea Challenge site (<https://deepseachallenge.com/>) and the crushed-Styrofoam-cup video in the README.
+- 📺 **Optional:** New Scientist, "These are the deepest fish ever filmed" (snailfish at 8,336 m): <https://www.youtube.com/watch?v=WExq0td0PEw>. OPB, plastic foam cups crushed at the bottom of the ocean: <https://www.youtube.com/shorts/CjuhT4iOoWY>. BBC News, Mariana Trench record dive: <https://www.youtube.com/watch?v=LKXvdyNz6L8>. Streaming: *Blue Planet II*, "The Deep" (snailfish in the Mariana Trench; Gulf of Mexico brine pools) or *Blue Planet*, "The Deep" (fish at the bottom of the Mariana Trench). Also the Deepsea Challenge site: <https://deepseachallenge.com/>.
 - **Homework:** Intertidal animal cards.
 
 ---
@@ -237,7 +237,7 @@ The organizers' slides skip these zones, but rule 9a lists them. Easy points for
 - **Wiggle: Tide's Out! (5):** The coach calls out what hits the shore, and kids act out the survival trick. **"Wave!"**: grab a chair leg and hold on. **"Sun!"**: curl up tight like a closed mussel. **"Bird!"**: scuttle sideways and hide under a table like a crab. **"Tide's in!"**: open up and "filter feed" with waving hands. Last one to react is out.
 - **Binder (15):** One **Zone Page** each for intertidal, neritic, and oceanic. These are shorter than the depth zone pages, so all three fit. Glossary: *intertidal, tide, neritic, continental shelf, oceanic, filter feeder.*
 - **Quiz (10):** 5 new, 5 review (one "label both systems on a cross-section" diagram).
-- 📺 **Optional:** *Blue Planet II*, "Coasts": rock pool predators (starfish, anemones, clingfish hunting limpets), and a moray eel and an octopus hunting Sally Lightfoot crabs. Or *Blue Planet*, "Tidal Seas": intertidal crabs, and sharks and rays stranded at low tide. For neritic waters, *Blue Planet II*, "Green Seas" (kelp forests and seagrass).
+- 📺 **Optional:** Seacoast Science Center, "Explore the Rocky Shore: Tide Pooling 101": <https://www.youtube.com/watch?v=hTlJ3RJm50c>. Streaming: *Blue Planet II*, "Coasts" (rock pool predators like starfish, anemones, and clingfish hunting limpets; a moray eel and an octopus hunting Sally Lightfoot crabs) or *Blue Planet*, "Tidal Seas" (intertidal crabs; sharks and rays stranded at low tide). For neritic waters: *Blue Planet II*, "Green Seas" (kelp forests and seagrass), *Our Planet*, "Coastal Seas" (sea otters in kelp forests), or the documentary *My Octopus Teacher* (Netflix, a kelp forest).
 - **Homework:** Study the binder: one zone page each night.
 
 ---
@@ -246,7 +246,7 @@ The organizers' slides skip these zones, but rule 9a lists them. Easy points for
 
 **Topics:** b, d, f, everything pulled together · **After this lesson:** Take-home Test A
 
-- **Hook (3):** Mystery creature round: three photos, fast guesses on zone and adaptation.
+- **Hook (3):** Mystery creature round: three photos, fast guesses on zone and adaptation. Or pause on creatures in MBARI's "most loved moments in the deep" montage: <https://www.youtube.com/watch?v=bvOtSkwrKL4>.
 - **Design a creature (15):** Each kid draws a zone card at random (keep it secret) and builds a creature from clay and pipe cleaners that could survive there: light, color, eyes, mouth, body, how it eats. The partner guesses the zone from the adaptations. Swap.
 - **Wiggle: Adaptation Simon Says (5):** "Simon says **bioluminescence**" (flash fingers). "**Big eyes**" (circle hands around eyes). "**Countershading**" (spin to show your back, then your front). "**Gulper mouth**" (open arms wide). "**Close your shell**" (curl up). "**Vertical migration**" (stand up, crouch down). Speed it up.
 - **Binder (20):** The **Adaptations by Problem** chart (dark, being seen, little food, pressure, cold, tides → solutions → example animals) and the **Master Comparison Chart** (every zone in one table: both names, depth, light, temperature, pressure, food, two animals). These two pages become the best study sheets in the binder. Finish the glossary.
@@ -291,5 +291,7 @@ In priority order:
 - neal.fun, The Deep Sea (Lesson 1 hook): <https://neal.fun/deep-sea/>
 - *Blue Planet II* episode guide (to find clips): <https://en.wikipedia.org/wiki/Blue_Planet_II>
 - *The Blue Planet* (2001) episode guide: <https://en.wikipedia.org/wiki/The_Blue_Planet>
+- *Our Planet* episode guide: <https://en.wikipedia.org/wiki/Our_Planet>
+- MBARI YouTube channel (short deep-sea clips, great for mystery creatures): <https://www.youtube.com/user/MBARIvideo>
 - Science Friday, deep-ocean pressure activity: <https://www.sciencefriday.com/educational-resources/high-pressure-in-the-deep-ocean/>
 - Smithsonian, whale falls (Lesson 5 food web): <https://ocean.si.edu/ocean-life/marine-mammals/life-after-whale-whale-falls>
