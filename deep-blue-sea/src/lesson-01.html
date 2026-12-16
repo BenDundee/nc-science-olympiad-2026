@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deep Blue Sea Lesson 1</title>
+<style>
+  @page { size: Letter; margin: 0.55in 0.6in; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Helvetica, Arial, sans-serif; font-size: 10pt; line-height: 1.32; color: #1d1d1f; margin: 0; }
+  h1 { font-size: 21pt; margin: 0 0 2pt; color: #0b3c5d; }
+  h2 { font-size: 13pt; margin: 14pt 0 5pt; color: #0b3c5d; border-bottom: 2px solid #1aa6b7; padding-bottom: 2pt; }
+  h3 { font-size: 11pt; margin: 10pt 0 3pt; }
+  p { margin: 3pt 0 5pt; }
+  ul, ol { margin: 3pt 0 6pt; padding-left: 18pt; }
+  li { margin: 1.5pt 0; }
+  .sub { color: #555; font-size: 10pt; margin-bottom: 8pt; }
+  .grid { display: flex; gap: 12pt; }
+  .grid > div { flex: 1; }
+  .box { border: 1.5px solid #0b3c5d; border-radius: 6pt; padding: 6pt 9pt; margin: 6pt 0; break-inside: avoid; }
+  .warn { border-color: #c0392b; background: #fdf1ef; }
+  .tip { border-color: #1aa6b7; background: #eaf8fa; }
+  .say { font-style: italic; color: #333; border-left: 3px solid #0b3c5d; padding-left: 7pt; margin: 4pt 0 6pt; }
+  .block { margin-bottom: 6pt; }
+  .block > p:first-child { break-after: avoid; }
+  .time { display: inline-block; background: #0b3c5d; color: #fff; font-weight: bold; font-size: 9pt; padding: 1pt 6pt; border-radius: 8pt; margin-right: 5pt; }
+  table { border-collapse: collapse; width: 100%; margin: 5pt 0 8pt; }
+  th, td { border: 1px solid #888; padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #e6f1f7; }
+  tr { break-inside: avoid; }
+  .tall td { height: 22pt; }
+  .page { break-before: page; }
+  .kid { font-size: 11.5pt; }
+  .kid h1 { font-size: 22pt; }
+  .kid h2 { font-size: 14pt; }
+  .drawbox { border: 1.5px dashed #888; height: 120pt; border-radius: 6pt; margin: 4pt 0 8pt; }
+  .small { font-size: 9pt; color: #555; }
+  .check li { list-style: "☐  "; }
+  .line { border-bottom: 1px solid #888; height: 20pt; }
+  .flash { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 6pt; }
+  .flash div { border: 1px dashed #777; height: 118pt; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 6pt; font-size: 12pt; }
+  .flash .sci { font-weight: bold; color: #0b3c5d; font-size: 13pt; }
+  .flash .com { font-weight: bold; color: #1aa6b7; font-size: 14pt; }
+  .flash .shore { font-weight: bold; color: #6d5233; font-size: 13pt; }
+  .flash small { font-size: 9.5pt; color: #444; margin-top: 4pt; }
+  .acard { border: 2px solid #0b3c5d; border-radius: 8pt; padding: 7pt 10pt; height: 4.45in; break-inside: avoid; margin-bottom: 0.12in; display: flex; flex-direction: column; }
+  .acard .top { display: flex; gap: 10pt; }
+  .acard .photo { border: 1.5px dashed #888; width: 2.5in; height: 1.75in; border-radius: 6pt; display:flex; align-items:center; justify-content:center; color:#999; font-size:9pt; }
+  .acard .fields { flex: 1; }
+  .acard .f { border-bottom: 1px solid #888; padding: 7pt 0 2pt; font-size: 10.5pt; }
+  .acard .q { font-size: 10.5pt; margin-top: 6pt; font-weight: bold; }
+  .acard .l { border-bottom: 1px solid #888; height: 17pt; }
+  .gloss td { height: 30pt; }
+  .gloss td:first-child { width: 28%; font-weight: bold; }
+  .qz { margin: 7pt 0; break-inside: avoid; }
+  .qz .n { font-weight: bold; color: #1aa6b7; }
+  .ans { display: inline-block; border-bottom: 1px solid #333; width: 120pt; }
+  svg text { font-family: "DejaVu Sans", Helvetica, sans-serif; }
+</style>
+</head>
+<body>
+
+<h1>Deep Blue Sea · Lesson 1: Mission: Dive!</h1>
+<div class="sub">Coach plan · about 60 minutes · 2 kids (a 4th grader and a 6th grader) · Topics: rule 9a, every zone by both names, and the two ways to slice the ocean · Needs a hallway at least 12 m (40 ft) long</div>
+
+<div class="grid">
+<div class="box">
+<h3 style="margin-top:2pt">By the end, kids can…</h3>
+<ul>
+  <li>Name the five depth zones <b>in order</b>, with <b>both names</b> (Epipelagic = Sunlight, and so on).</li>
+  <li>Give the depth where each zone starts and ends.</li>
+  <li>Name the three distance-from-shore zones: <b>intertidal, neritic, oceanic</b>.</li>
+  <li>Say why the ocean is sliced two ways: <b>by depth</b> (light) and <b>by distance from shore</b>.</li>
+  <li>Know how the event works: a 50-minute written test, about 60 questions, pencils only.</li>
+</ul>
+</div>
+<div class="box">
+<h3 style="margin-top:2pt">Before kids arrive (15 min)</h3>
+<ul class="check">
+  <li>Screen with <b>neal.fun/deep-sea</b> open at the top</li>
+  <li>Roll of <b>adding-machine tape</b> (12 m or more), meter stick, masking tape, markers</li>
+  <li>Small sticky notes or index cards for zone labels and depth markers</li>
+  <li><b>Binder</b> (1-inch, 3-ring), 6 tab dividers, sheet protectors; one notebook packet per kid; colored pencils (blues, brown, yellow)</li>
+  <li><b>Sub Tracker</b> page (in this packet) taped to the wall, a paper submarine and tape</li>
+  <li>Flash cards page printed on card stock and cut out (or cut them out with the kids at the end)</li>
+  <li>4–6 blank <b>Animal Card</b> pages for homework</li>
+  <li>Optional: <i>Blue Planet II</i> “One Ocean” cued up</li>
+</ul>
+</div>
+</div>
+
+<div class="box warn">
+<b>Safety today.</b> Nothing risky. Tape the paper strip flat to the floor so nobody slips on it, and keep the hallway game to fast walking.
+</div>
+
+<div class="box tip">
+<b>Running squirrely kids:</b> Bodies moving first, talking second, never more than 2 minutes of talking at a time. Today’s job is just <b>names and order</b>. Kids don’t need to learn the animals yet. <b>Two kids, two ages:</b> the 6th grader is today’s <b>Measurer</b> (meter stick, numbers) and the 4th grader is the <b>Labeler</b> (writes and places the zone signs). Swap halfway down the hallway. On the binder page, the 4th grader colors and labels the map while the 6th grader writes the depth ranges, then they check each other’s work.
+</div>
+
+<div class="box">
+<b>New this season: the both-names rule.</b> The organizers confirmed that kids must know the <b>scientific name and the common name</b> for every zone (Event Intel, Sept. 8, 2026). Start the habit today. Any time someone says a zone with only one name, they get a <b>bubble</b> (a tally on the whiteboard). Few bubbles at the end means a bonus 200 m for the Sub Tracker. Say both names yourself, every time.
+</div>
+
+<h2>The plan</h2>
+
+<div class="block">
+<p><span class="time">0–5 min</span><b>Hook: How deep does it go?</b> No introduction. Put neal.fun/deep-sea on the screen and start scrolling down slowly.</p>
+<div class="say">“We’re going to dive to the very bottom of the ocean. Yell <b>‘Lights out!’</b> when you think the sunlight runs out, and yell <b>‘Glow!’</b> the first time you see an animal making its own light.”</div>
+<p>Let them yell. Stop around 200 m (“Look how blue it got”), then near 1,000 m (“Sunlight is basically gone”). Scroll fast past the middle and stop at the bottom: about 11,000 m. <b>“The deepest place on Earth is almost 11 kilometers down. That’s about 25 Empire State Buildings stacked up. Let’s go measure it.”</b></p>
+</div>
+
+<div class="block">
+<p><span class="time">5–25 min</span><b>The 11-meter ocean.</b> Head to the hallway. Tape the end of the paper strip to the floor and write <b>SURFACE (0 m)</b>.</p>
+<div class="say">“In our hallway ocean, 1 meter of tape is 1,000 meters of real ocean. So 1 centimeter is 10 meters, about as tall as a three-story building.”</div>
+<p>The Measurer measures each depth and the Labeler writes a sign with <b>both names</b> on the strip. Make the kids say both names out loud as each sign goes down.</p>
+<table>
+<tr><th>Tape (from surface)</th><th>Real depth</th><th>Sign to write</th><th>Line to say</th></tr>
+<tr><td>4 cm</td><td>40 m</td><td>🤿 Scuba divers</td><td>“That’s about as deep as people usually dive. Barely past the start.”</td></tr>
+<tr><td>20 cm</td><td>200 m</td><td>End of the <b>Epipelagic (Sunlight)</b> zone</td><td>“Above this line there’s enough sunlight for plants and algae to grow. That’s where almost all ocean food starts.”</td></tr>
+<tr><td>1 m</td><td>1,000 m</td><td>End of the <b>Mesopelagic (Twilight)</b> zone</td><td>“Dim and blue. Too dark for plants. Lots of animals glow here.”</td></tr>
+<tr><td>2 m</td><td>about 2,000 m</td><td>🐋 Sperm whales dive here</td><td>“The deepest-diving whale. It holds its breath for over an hour.”</td></tr>
+<tr><td>3.8 m</td><td>about 3,800 m</td><td>🚢 Titanic wreck</td><td>“The Titanic sank into the midnight zone.”</td></tr>
+<tr><td>4 m</td><td>4,000 m</td><td>End of the <b>Bathypelagic (Midnight)</b> zone</td><td>“No sunlight at all. Ever. The only light comes from animals.”</td></tr>
+<tr><td>6 m</td><td>6,000 m</td><td>End of the <b>Abyssopelagic (Abyss)</b> zone</td><td>“‘Abyss’ means ‘no bottom’ in Greek. Most of the sea floor is down here.”</td></tr>
+<tr><td>8.3 m</td><td>8,336 m</td><td>🐟 Deepest fish ever filmed (a snailfish)</td><td>“A fish lives way down here!”</td></tr>
+<tr><td>about 11 m</td><td>about 10,994 m</td><td><b>Hadalpelagic (Trenches)</b> zone bottom: Challenger Deep</td><td>“The bottom of the Mariana Trench. Deeper than Mount Everest is tall.”</td></tr>
+</table>
+<p>Then walk back up the strip together, calling out each zone by both names, then down again faster. <b>Word clues help:</b> <i>epi</i> = on top, <i>meso</i> = middle, <i>bathy</i> = deep, <i>abysso</i> = no bottom, <i>hadal</i> = from Hades, the Greek underworld. <i>Pelagic</i> means “open sea.” Order trick: <b>“Every Morning Big Anglers Hide”</b> (Epi, Meso, Bathy, Abysso, Hadal). Better yet, let the kids make up their own.</p>
+<p><b>Second way to slice it (last 5 minutes here).</b> At the surface end, draw a beach on a sheet of paper and tape it by the strip, or sketch it on the whiteboard.</p>
+<div class="say">“So far we sliced the ocean by <b>depth</b>, which is really about <b>light</b>. Scientists also slice it by <b>how far from shore</b>. Where the waves crash and the tide goes in and out is the <b>intertidal</b> zone. The shallow water over the edge of the continent, called the <b>continental shelf</b>, is the <b>neritic</b> zone. Past the edge of the shelf, where the ocean gets deep, is the <b>oceanic</b> zone. A tuna swimming far from land near the surface is in the oceanic zone <i>and</i> the sunlight zone, both at once.”</div>
+<p class="small">Leave the strip up if you can. Lesson 6 lays an 8.8 m paper Mount Everest next to it.</p>
+</div>
+
+<div class="block">
+<p><span class="time">25–30 min</span><b>Wiggle break: Zone Elevator.</b> Call a zone and kids show its depth with their bodies:</p>
+<ul>
+  <li><b>Sunlight / Epipelagic:</b> reach up on tiptoes.</li>
+  <li><b>Twilight / Mesopelagic:</b> stand normally.</li>
+  <li><b>Midnight / Bathypelagic:</b> crouch.</li>
+  <li><b>Abyss / Abyssopelagic:</b> sit on the floor.</li>
+  <li><b>Trenches / Hadalpelagic:</b> lie flat.</li>
+</ul>
+<p>Start with common names, then switch to scientific names, then mix them. Speed up. <b>Round 2:</b> call depths in meters instead (“2,500!” means crouch). <b>Round 3:</b> kids take turns being the caller.</p>
+</div>
+
+<div class="block">
+<p><span class="time">30–45 min</span><b>Start the binder.</b> Set up the six tabs together (labels are on the binder page in the packet): 1. Rules and Map, 2. Zones, 3. Animals, 4. Big Ideas, 5. Glossary, 6. Quizzes and Tests.</p>
+<div class="say">“This binder is how we study. You can’t bring it to the tournament, only pencils. But building it is how the facts get into your head. Everything in it is written by you.”</div>
+<ol>
+  <li><b>Zone Map</b> (tab 1). Kids fill in all eight zones: both names and the depth range for each depth zone, plus A, B, C across the top for intertidal, neritic, oceanic. Color the water lighter at the top and darker going down. Answer key below.</li>
+  <li><b>Glossary</b> (tab 5). Add the first five words together. Kids write the meanings in their own words: <b>zone</b> (a layer or area of the ocean with similar conditions), <b>pelagic</b> (open sea; the water itself, away from the bottom), <b>epipelagic</b> (the top layer, surface to 200 m, the sunlight zone), <b>abiotic</b> (non-living things that affect life: light, temperature, pressure), <b>continental shelf</b> (the shallow edge of a continent under the sea).</li>
+</ol>
+</div>
+
+<div class="block">
+<p><span class="time">45–53 min</span><b>Quiz.</b> Partners take it <b>together</b>, the way they will at the tournament. Practice the split: one takes questions 1–5, the other takes 6–10, then they swap and check. Score it right away with the key below, then put it in tab 6. Fix any misses in a different color.</p>
+</div>
+
+<div class="block">
+<p><span class="time">53–60 min</span><b>Dive the sub, then homework.</b> Every quiz point dives the sub <b>100 m</b> on the Sub Tracker. Add the both-names bonus if they earned it. Tests count too, so a strong season reaches the Challenger Deep by tournament day. Then hand out the homework:</p>
+<ul>
+  <li><b>Animal cards</b> for the sunlight zone: clownfish, sea turtle, tuna, dolphin, jellyfish or zooplankton. Split them (for example, 3 for the 6th grader and 2 for the 4th grader). About 15 minutes. Next practice, each kid teaches their cards to their partner in 1 minute.</li>
+  <li><b>Flash cards:</b> play the matching game at home (directions on the card page).</li>
+</ul>
+<p class="small">Good homework sources: NOAA, MBARI “Animals of the Deep,” the Monterey Bay Aquarium, and National Geographic Kids. All are listed in the README. Remind them to write facts in their own words, not copy.</p>
+</div>
+
+<h2>Answer key: Zone Map</h2>
+<svg width="100%" viewBox="0 0 900 540" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="600" height="70" fill="#fdfbe9"/>
+<circle cx="560" cy="28" r="16" fill="#f7c948"/>
+<rect x="0" y="70" width="600" height="50" fill="#7fc8e8"/>
+<rect x="0" y="120" width="600" height="65" fill="#3b8fc0"/>
+<rect x="0" y="185" width="600" height="105" fill="#1d4f7a"/>
+<rect x="0" y="290" width="600" height="80" fill="#13314f"/>
+<rect x="0" y="370" width="600" height="150" fill="#0a1a2c"/>
+<path d="M0,62 L40,62 L70,78 L180,112 L270,355 L460,360 L505,518 L545,518 L580,362 L600,362 L600,540 L0,540 Z" fill="#b08a5a" stroke="#6d5233" stroke-width="2"/>
+<line x1="0" y1="70" x2="600" y2="70" stroke="#1a6fa0" stroke-width="2"/>
+<text x="6" y="56" font-size="11" fill="#6d5233">shore</text>
+<text x="95" y="128" font-size="10" fill="#fff" transform="rotate(17 95 128)">continental shelf</text>
+<text x="330" y="380" font-size="10" fill="#fff">sea floor (abyssal plain)</text>
+<text x="470" y="535" font-size="10" fill="#fff">trench</text>
+<line x1="600" y1="120" x2="900" y2="120" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="89.0" font-size="13" font-weight="bold" fill="#0b3c5d">Epipelagic (Sunlight)</text>
+<text x="612" y="105.0" font-size="11" fill="#333">0–200 m</text>
+<line x1="600" y1="185" x2="900" y2="185" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="146.5" font-size="13" font-weight="bold" fill="#0b3c5d">Mesopelagic (Twilight)</text>
+<text x="612" y="162.5" font-size="11" fill="#333">200–1,000 m</text>
+<line x1="600" y1="290" x2="900" y2="290" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="231.5" font-size="13" font-weight="bold" fill="#0b3c5d">Bathypelagic (Midnight)</text>
+<text x="612" y="247.5" font-size="11" fill="#333">1,000–4,000 m</text>
+<line x1="600" y1="370" x2="900" y2="370" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="324.0" font-size="13" font-weight="bold" fill="#0b3c5d">Abyssopelagic (Abyss)</text>
+<text x="612" y="340.0" font-size="11" fill="#333">4,000–6,000 m</text>
+<line x1="600" y1="520" x2="900" y2="520" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="439.0" font-size="13" font-weight="bold" fill="#0b3c5d">Hadalpelagic (Trenches)</text>
+<text x="612" y="455.0" font-size="11" fill="#333">6,000 m to the bottom (about 11,000 m)</text>
+<line x1="600" y1="70" x2="900" y2="70" stroke="#999" stroke-dasharray="4 3"/>
+<path d="M40,40 L40,34 L70,34 L70,40" fill="none" stroke="#0b3c5d" stroke-width="1.5"/>
+<text x="55.0" y="30" font-size="11" text-anchor="middle" fill="#0b3c5d" font-weight="bold">Intertidal</text>
+<path d="M72,40 L72,34 L180,34 L180,40" fill="none" stroke="#0b3c5d" stroke-width="1.5"/>
+<text x="126.0" y="30" font-size="11" text-anchor="middle" fill="#0b3c5d" font-weight="bold">Neritic</text>
+<path d="M182,40 L182,34 L520,34 L520,40" fill="none" stroke="#0b3c5d" stroke-width="1.5"/>
+<text x="351.0" y="30" font-size="11" text-anchor="middle" fill="#0b3c5d" font-weight="bold">Oceanic</text>
+<text x="612" y="44" font-size="11" fill="#555">Across the top: distance from shore</text>
+<text x="612" y="60" font-size="11" fill="#555">Down the side: depth (not to scale)</text>
+</svg>
+
+<h2>Answer key: Quiz</h2>
+<table>
+<tr><th>#</th><th>Answer</th><th>Why (say this when reviewing)</th></tr>
+<tr><td>1–5</td><td>1 C (Sunlight), 2 E (Twilight), 3 A (Midnight), 4 D (Abyss), 5 B (Trenches)</td><td>Use the word clues: epi = top, meso = middle, bathy = deep, abysso = no bottom, hadal = underworld.</td></tr>
+<tr><td>6</td><td>Sunlight, Twilight, Midnight, Abyss, Trenches</td><td>Light fades as you go down: sun → twilight → midnight → total dark.</td></tr>
+<tr><td>7</td><td>B, 200 m</td><td>Below 200 m there isn’t enough light for plants and algae.</td></tr>
+<tr><td>8</td><td>False</td><td>The twilight zone is too dim for photosynthesis. Plants and algae need the sunlight zone.</td></tr>
+<tr><td>9</td><td>Intertidal</td><td>“Inter” = between, so between the tides.</td></tr>
+<tr><td>10</td><td>A, neritic</td><td>Shallow water over the continental shelf.</td></tr>
+<tr><td>Bonus</td><td>Oceanic and Bathypelagic (Midnight)</td><td>Far from shore = oceanic. 3,000 m is between 1,000 and 4,000 m = midnight. Every spot in the ocean has one name from each system.</td></tr>
+</table>
+
+<div style="break-inside: avoid"><h2>Coach cheat sheet</h2>
+<table>
+<tr><th>Zone (scientific / common)</th><th>Depth</th><th>Light</th><th>Temperature</th><th>Food</th></tr>
+<tr><td>Epipelagic / Sunlight</td><td>0–200 m</td><td>Most; enough for photosynthesis</td><td>Warmest, changes most</td><td>Most; ~90% of ocean life</td></tr>
+<tr><td>Mesopelagic / Twilight</td><td>200–1,000 m</td><td>Dim; too dark for plants</td><td>Drops fast (thermocline)</td><td>Scarce; many animals migrate up at night to eat</td></tr>
+<tr><td>Bathypelagic / Midnight</td><td>1,000–4,000 m</td><td>None, except animal light</td><td>About 4 °C (39 °F), constant</td><td>Very scarce</td></tr>
+<tr><td>Abyssopelagic / Abyss</td><td>4,000–6,000 m</td><td>None</td><td>Near freezing</td><td>Marine snow, whale falls</td></tr>
+<tr><td>Hadalpelagic / Trenches</td><td>6,000 m to about 11,000 m</td><td>None</td><td>Just above freezing</td><td>Very scarce; some bacteria use chemicals instead of light</td></tr>
+<tr><td>Intertidal</td><td>Between high and low tide</td><td colspan="3">Underwater part of the day and dry part of the day. Waves, drying out, heat and cold.</td></tr>
+<tr><td>Neritic</td><td>Over the continental shelf (to about 200 m deep)</td><td colspan="3">Sunny, shallow, lots of food from land. Most fishing happens here.</td></tr>
+<tr><td>Oceanic</td><td>Past the edge of the shelf</td><td colspan="3">Open ocean. Includes all five depth zones.</td></tr>
+</table></div>
+
+<table>
+<tr><th>If this happens…</th><th>Try this</th></tr>
+<tr><td>“Why does it need two names?”</td><td>Scientists use the Greek names everywhere in the world. The common names are easier to remember. The test can use either one, so we learn both.</td></tr>
+<tr><td>“Is the sunlight zone really only 200 m?”</td><td>Sunlight goes a bit deeper, but below about 200 m there isn’t enough for plants. Faint light reaches about 1,000 m. Below that, it’s black.</td></tr>
+<tr><td>“Has anyone been to the bottom?”</td><td>Yes. Two people first reached the Challenger Deep in 1960 in a deep-diving sub called the <i>Trieste</i>. Since 2019 a few dozen more have gone. Most deep-sea exploring is done by robots (ROVs) instead.</td></tr>
+<tr><td>Kids mix up abyss and trenches</td><td>The abyss is the huge flat sea floor (most of the ocean bottom). Trenches are deep, narrow cracks cut into it, like a canyon in a giant floor.</td></tr>
+<tr><td>Kids are bouncing off walls</td><td>Run another Zone Elevator round, or have them race to stand on a zone sign on the hallway strip when you call it.</td></tr>
+</table>
+<div class="box tip">
+<b>📺 Video menu (optional, a few minutes each).</b> Use one in place of the hook, as the wiggle-break cooldown, or at the end. YouTube links were checked; streaming scenes are from episode guides, so cue them up ahead of time.
+<ul>
+  <li><b>SciShow Kids, “Let’s Learn the Ocean Zones!”</b> (YouTube, 3:41): <i>youtube.com/watch?v=fHVE4B-UjmM</i>. Kid-level tour of the sunlight, twilight, and midnight zones.</li>
+  <li><b>“How Deep Does the Ocean Go? Ocean Zones for Kids”</b> (Words By Zoey, YouTube; on the NCSO resources list): <i>youtube.com/watch?v=ImWadswXH-M</i></li>
+  <li><b>BBC News, “Mariana Trench: Record-breaking journey to the bottom of the ocean”</b> (YouTube): <i>youtube.com/watch?v=LKXvdyNz6L8</i>. Show it when you reach the 11 m end of the strip.</li>
+  <li><b>New Scientist, “These are the deepest fish ever filmed”</b> (YouTube): <i>youtube.com/watch?v=WExq0td0PEw</i>. Goes with the 8.3 m snailfish marker.</li>
+  <li><i>Blue Planet II</i>, “One Ocean,” opening tour (streaming), or <i>The Blue Planet</i>, “Ocean World.”</li>
+</ul>
+</div>
+
+<h2>Why this order</h2>
+<p class="small">Names and order are the skeleton everything else hangs on, so they come first, and kids learn them by walking them, not reading them. The hallway strip makes the scale real (the sunlight zone is a tiny sliver at the top). The both-names rule starts on day one because the organizers require it. The binder starts today too, so kids see the payoff right away. The animals wait for next week, when each zone gets its own lesson. The homework cards for the sunlight zone set up Lesson 2.</p>
+
+<!-- ======================= KID NOTEBOOK ======================= -->
+<div class="page kid">
+<h1>🌊 Lesson 1: Mission: Dive!</h1>
+<p>Name: ______________________ &nbsp;&nbsp; Date: ____________ &nbsp;&nbsp; Job today: ______________</p>
+<h2>Zone Map (Binder tab 1)</h2>
+<p>Fill in <b>both names</b> and the <b>depth</b> for each layer. Label A, B, and C across the top. Then color: light blue at the top, darker and darker going down, black at the bottom.</p>
+<svg width="100%" viewBox="0 0 900 540" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="600" height="70" fill="#fdfbe9"/>
+<circle cx="560" cy="28" r="16" fill="#f7c948"/>
+<rect x="0" y="70" width="600" height="50" fill="#7fc8e8"/>
+<rect x="0" y="120" width="600" height="65" fill="#3b8fc0"/>
+<rect x="0" y="185" width="600" height="105" fill="#1d4f7a"/>
+<rect x="0" y="290" width="600" height="80" fill="#13314f"/>
+<rect x="0" y="370" width="600" height="150" fill="#0a1a2c"/>
+<path d="M0,62 L40,62 L70,78 L180,112 L270,355 L460,360 L505,518 L545,518 L580,362 L600,362 L600,540 L0,540 Z" fill="#b08a5a" stroke="#6d5233" stroke-width="2"/>
+<line x1="0" y1="70" x2="600" y2="70" stroke="#1a6fa0" stroke-width="2"/>
+<text x="6" y="56" font-size="11" fill="#6d5233">shore</text>
+<text x="95" y="128" font-size="10" fill="#fff" transform="rotate(17 95 128)">continental shelf</text>
+<text x="330" y="380" font-size="10" fill="#fff">sea floor (abyssal plain)</text>
+<text x="470" y="535" font-size="10" fill="#fff">trench</text>
+<line x1="600" y1="120" x2="900" y2="120" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="87.0" font-size="11" fill="#333">Scientific: ______________________</text>
+<text x="612" y="103.0" font-size="11" fill="#333">Common: ______ Depth: ___________</text>
+<line x1="600" y1="185" x2="900" y2="185" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="144.5" font-size="11" fill="#333">Scientific: ______________________</text>
+<text x="612" y="160.5" font-size="11" fill="#333">Common: ______ Depth: ___________</text>
+<line x1="600" y1="290" x2="900" y2="290" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="229.5" font-size="11" fill="#333">Scientific: ______________________</text>
+<text x="612" y="245.5" font-size="11" fill="#333">Common: ______ Depth: ___________</text>
+<line x1="600" y1="370" x2="900" y2="370" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="322.0" font-size="11" fill="#333">Scientific: ______________________</text>
+<text x="612" y="338.0" font-size="11" fill="#333">Common: ______ Depth: ___________</text>
+<line x1="600" y1="520" x2="900" y2="520" stroke="#999" stroke-dasharray="4 3"/>
+<text x="612" y="437.0" font-size="11" fill="#333">Scientific: ______________________</text>
+<text x="612" y="453.0" font-size="11" fill="#333">Common: ______ Depth: ___________</text>
+<line x1="600" y1="70" x2="900" y2="70" stroke="#999" stroke-dasharray="4 3"/>
+<path d="M40,40 L40,34 L70,34 L70,40" fill="none" stroke="#0b3c5d" stroke-width="1.5"/>
+<text x="55.0" y="30" font-size="11" text-anchor="middle" fill="#0b3c5d" font-weight="bold">A: _______</text>
+<path d="M72,40 L72,34 L180,34 L180,40" fill="none" stroke="#0b3c5d" stroke-width="1.5"/>
+<text x="126.0" y="30" font-size="11" text-anchor="middle" fill="#0b3c5d" font-weight="bold">B: _________</text>
+<path d="M182,40 L182,34 L520,34 L520,40" fill="none" stroke="#0b3c5d" stroke-width="1.5"/>
+<text x="351.0" y="30" font-size="11" text-anchor="middle" fill="#0b3c5d" font-weight="bold">C: ______________</text>
+<text x="612" y="44" font-size="11" fill="#555">Across the top: distance from shore</text>
+<text x="612" y="60" font-size="11" fill="#555">Down the side: depth (not to scale)</text>
+</svg>
+<p><b>Order trick:</b> E___________ M___________ B___________ A___________ H___________ &nbsp; (make up your own sentence!)</p>
+<p>My sentence: ______________________________________________________________</p>
+<p><b>Every spot in the ocean has two zone names:</b> one for how <b>deep</b> it is and one for how <b>far from shore</b> it is.</p>
+</div>
+
+<div class="page kid">
+<h1>Quiz · Lesson 1</h1>
+<p>Names: ______________________ &amp; ______________________ &nbsp;&nbsp; Score: ______ / 10 (+ bonus)</p>
+<p class="small">Split it: one partner does 1–5, the other does 6–10. Then swap and check!</p>
+
+<div class="qz"><span class="n">1–5. Matching.</span> Write the letter of the common name next to each scientific name.
+<table style="width:85%">
+<tr><td style="width:50%">1. Epipelagic ______</td><td>A. Midnight zone</td></tr>
+<tr><td>2. Mesopelagic ______</td><td>B. Trenches</td></tr>
+<tr><td>3. Bathypelagic ______</td><td>C. Sunlight zone</td></tr>
+<tr><td>4. Abyssopelagic ______</td><td>D. Abyss</td></tr>
+<tr><td>5. Hadalpelagic ______</td><td>E. Twilight zone</td></tr>
+</table></div>
+
+<div class="qz"><span class="n">6. Put them in order.</span> Number these zones from <b>1 (top)</b> to <b>5 (bottom)</b>.<br>
+____ Midnight &nbsp;&nbsp; ____ Sunlight &nbsp;&nbsp; ____ Trenches &nbsp;&nbsp; ____ Twilight &nbsp;&nbsp; ____ Abyss</div>
+
+<div class="qz"><span class="n">7. Multiple choice.</span> The sunlight zone goes from the surface down to about:<br>
+A. 20 m &nbsp;&nbsp;&nbsp; B. 200 m &nbsp;&nbsp;&nbsp; C. 2,000 m &nbsp;&nbsp;&nbsp; D. 6,000 m</div>
+
+<div class="qz"><span class="n">8. True or false?</span> Plants and algae can grow in the twilight zone. &nbsp;&nbsp; <b>T &nbsp; / &nbsp; F</b></div>
+
+<div class="qz"><span class="n">9. Fill in the blank.</span> The part of the shore between high tide and low tide is the <span class="ans"></span> zone.</div>
+
+<div class="qz"><span class="n">10. Multiple choice.</span> The shallow water over the continental shelf is the:<br>
+A. neritic zone &nbsp;&nbsp; B. oceanic zone &nbsp;&nbsp; C. hadalpelagic zone &nbsp;&nbsp; D. abyssopelagic zone</div>
+
+<div class="qz"><span class="n">Bonus.</span> A whale is swimming <b>far from shore</b>, <b>3,000 m deep</b>. Name <b>both</b> zones it’s in. (Use both names for the depth zone!)<br>
+Distance-from-shore zone: <span class="ans" style="width:150pt"></span> &nbsp; Depth zone: <span class="ans" style="width:170pt"></span></div>
+
+<h2>Glossary starter (Binder tab 5)</h2>
+<p class="small">Write each meaning in your own words. Keep adding words every lesson, in ABC order.</p>
+<table class="gloss">
+<tr><th>Word</th><th>What it means</th></tr>
+<tr><td>abiotic</td><td></td></tr>
+<tr><td>continental shelf</td><td></td></tr>
+<tr><td>epipelagic</td><td></td></tr>
+<tr><td>pelagic</td><td></td></tr>
+<tr><td>zone</td><td></td></tr>
+</table>
+</div>
+
+<div class="page kid">
+<h1>Zone Flash Cards</h1>
+<p class="small">Cut on the dashed lines. <b>Memory game:</b> shuffle, lay them face down, and flip two at a time. A match is a scientific name with its common name, or a shore zone with its meaning. Keep the cards in a zip bag in the binder.</p>
+<div class="flash">
+<div><span class="sci">Epipelagic</span></div>
+<div><span class="com">Sunlight zone</span><small>0–200 m</small></div>
+<div><span class="sci">Mesopelagic</span></div>
+<div><span class="com">Twilight zone</span><small>200–1,000 m</small></div>
+<div><span class="sci">Bathypelagic</span></div>
+<div><span class="com">Midnight zone</span><small>1,000–4,000 m</small></div>
+<div><span class="sci">Abyssopelagic</span></div>
+<div><span class="com">Abyss</span><small>4,000–6,000 m</small></div>
+<div><span class="sci">Hadalpelagic</span></div>
+<div><span class="com">Trenches</span><small>6,000 m to the bottom (about 11,000 m)</small></div>
+<div><span class="shore">Intertidal</span></div>
+<div><small style="font-size:11pt">Between high tide and low tide</small></div>
+<div><span class="shore">Neritic</span></div>
+<div><small style="font-size:11pt">Shallow water over the continental shelf</small></div>
+<div><span class="shore">Oceanic</span></div>
+<div><small style="font-size:11pt">Open ocean past the edge of the shelf</small></div>
+</div>
+</div>
+
+<div class="page kid">
+<h1>Binder Setup</h1>
+<p>Label your six tabs. Every page you make goes behind one of these.</p>
+<table>
+<tr><th style="width:12%">Tab</th><th style="width:30%">Name</th><th>What goes here</th></tr>
+<tr><td>1</td><td><b>Rules and Map</b></td><td>The event rules and our Zone Map</td></tr>
+<tr><td>2</td><td><b>Zones</b></td><td>One page for each of the 8 zones (we make one almost every lesson)</td></tr>
+<tr><td>3</td><td><b>Animals</b></td><td>An Animal Card for every animal on the list (homework)</td></tr>
+<tr><td>4</td><td><b>Big Ideas</b></td><td>Vertical migration, adaptations by problem, the master comparison chart</td></tr>
+<tr><td>5</td><td><b>Glossary</b></td><td>Words and meanings, in ABC order</td></tr>
+<tr><td>6</td><td><b>Quizzes and Tests</b></td><td>Every quiz, with mistakes fixed in a different color</td></tr>
+</table>
+<h2>How the real event works</h2>
+<ul>
+  <li>You and your partner take <b>one written test together</b>. You get <b>50 minutes</b>, for about <b>60 questions</b>.</li>
+  <li>You can bring <b>pencils only</b>. The binder stays home!</li>
+  <li>Questions can be multiple choice, matching, fill in the blank, diagrams, or true/false.</li>
+  <li>Use <b>both names</b> for the depth zones.</li>
+  <li><b>Never leave a blank.</b> A guess might be right. A blank never is.</li>
+</ul>
+<h2>Homework this week</h2>
+<table class="tall">
+<tr><th>Animal (sunlight zone)</th><th>Who’s making the card?</th><th>Done?</th></tr>
+<tr><td>Clownfish</td><td></td><td></td></tr>
+<tr><td>Sea turtle</td><td></td><td></td></tr>
+<tr><td>Tuna</td><td></td><td></td></tr>
+<tr><td>Dolphin</td><td></td><td></td></tr>
+<tr><td>Jellyfish or zooplankton</td><td></td><td></td></tr>
+</table>
+<p>Next practice: teach your cards to your partner in <b>1 minute each</b>!</p>
+</div>
+
+<div class="page kid">
+<div class="acard">
+<div class="top"><div class="photo">Glue a photo or draw it here</div>
+<div class="fields">
+<div class="f"><b>Animal:</b></div>
+<div class="f"><b>Zone (both names):</b></div>
+<div class="f"><b>Zone (both names):</b> <span class="small">(if it lives in two)</span></div>
+<div class="f"><b>How big?</b></div>
+</div></div>
+<div class="q">What do I notice about it?</div><div class="l"></div>
+<div class="q">What makes its home hard to live in? (dark? cold? pressure? little food? waves?)</div><div class="l"></div>
+<div class="q">How is it adapted? (body part or behavior → what problem it solves)</div><div class="l"></div><div class="l"></div>
+<div class="q">Something special or weird about it:</div><div class="l"></div>
+<div class="small" style="margin-top:4pt">Where I found this (book or website): ____________________ &nbsp; Made by: ______________</div>
+</div>
+<div class="acard">
+<div class="top"><div class="photo">Glue a photo or draw it here</div>
+<div class="fields">
+<div class="f"><b>Animal:</b></div>
+<div class="f"><b>Zone (both names):</b></div>
+<div class="f"><b>Zone (both names):</b> <span class="small">(if it lives in two)</span></div>
+<div class="f"><b>How big?</b></div>
+</div></div>
+<div class="q">What do I notice about it?</div><div class="l"></div>
+<div class="q">What makes its home hard to live in? (dark? cold? pressure? little food? waves?)</div><div class="l"></div>
+<div class="q">How is it adapted? (body part or behavior → what problem it solves)</div><div class="l"></div><div class="l"></div>
+<div class="q">Something special or weird about it:</div><div class="l"></div>
+<div class="small" style="margin-top:4pt">Where I found this (book or website): ____________________ &nbsp; Made by: ______________</div>
+</div>
+</div>
+
+<div class="page kid">
+<h1 style="text-align:center">🚢 Sub Tracker</h1>
+<p style="text-align:center" class="small">Every quiz point = 100 m deeper. Can we reach the bottom by tournament day?</p>
+<svg width="100%" height="8.4in" viewBox="0 0 640 900" xmlns="http://www.w3.org/2000/svg">
+<rect x="120" y="40.0" width="220" height="15.3" fill="#7fc8e8"/>
+<text x="355" y="52.6" font-size="13" font-weight="bold" fill="#0b3c5d">← Epipelagic (Sunlight)</text>
+<rect x="120" y="55.3" width="220" height="61.1" fill="#3b8fc0"/>
+<text x="230" y="90.8" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Mesopelagic (Twilight)</text>
+<rect x="120" y="116.4" width="220" height="229.1" fill="#1d4f7a"/>
+<text x="230" y="235.9" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Bathypelagic (Midnight)</text>
+<rect x="120" y="345.5" width="220" height="152.7" fill="#13314f"/>
+<text x="230" y="426.8" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Abyssopelagic (Abyss)</text>
+<rect x="120" y="498.2" width="220" height="381.8" fill="#0a1a2c"/>
+<text x="230" y="694.1" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Hadalpelagic (Trenches)</text>
+<line x1="100" y1="40.0" x2="120" y2="40.0" stroke="#333"/>
+<text x="95" y="44.0" font-size="12" text-anchor="end">0 m</text>
+<line x1="110" y1="78.2" x2="120" y2="78.2" stroke="#333"/>
+<line x1="100" y1="116.4" x2="120" y2="116.4" stroke="#333"/>
+<text x="95" y="120.4" font-size="12" text-anchor="end">1,000 m</text>
+<line x1="110" y1="154.5" x2="120" y2="154.5" stroke="#333"/>
+<line x1="100" y1="192.7" x2="120" y2="192.7" stroke="#333"/>
+<text x="95" y="196.7" font-size="12" text-anchor="end">2,000 m</text>
+<line x1="110" y1="230.9" x2="120" y2="230.9" stroke="#333"/>
+<line x1="100" y1="269.1" x2="120" y2="269.1" stroke="#333"/>
+<text x="95" y="273.1" font-size="12" text-anchor="end">3,000 m</text>
+<line x1="110" y1="307.3" x2="120" y2="307.3" stroke="#333"/>
+<line x1="100" y1="345.5" x2="120" y2="345.5" stroke="#333"/>
+<text x="95" y="349.5" font-size="12" text-anchor="end">4,000 m</text>
+<line x1="110" y1="383.6" x2="120" y2="383.6" stroke="#333"/>
+<line x1="100" y1="421.8" x2="120" y2="421.8" stroke="#333"/>
+<text x="95" y="425.8" font-size="12" text-anchor="end">5,000 m</text>
+<line x1="110" y1="460.0" x2="120" y2="460.0" stroke="#333"/>
+<line x1="100" y1="498.2" x2="120" y2="498.2" stroke="#333"/>
+<text x="95" y="502.2" font-size="12" text-anchor="end">6,000 m</text>
+<line x1="110" y1="536.4" x2="120" y2="536.4" stroke="#333"/>
+<line x1="100" y1="574.5" x2="120" y2="574.5" stroke="#333"/>
+<text x="95" y="578.5" font-size="12" text-anchor="end">7,000 m</text>
+<line x1="110" y1="612.7" x2="120" y2="612.7" stroke="#333"/>
+<line x1="100" y1="650.9" x2="120" y2="650.9" stroke="#333"/>
+<text x="95" y="654.9" font-size="12" text-anchor="end">8,000 m</text>
+<line x1="110" y1="689.1" x2="120" y2="689.1" stroke="#333"/>
+<line x1="100" y1="727.3" x2="120" y2="727.3" stroke="#333"/>
+<text x="95" y="731.3" font-size="12" text-anchor="end">9,000 m</text>
+<line x1="110" y1="765.5" x2="120" y2="765.5" stroke="#333"/>
+<line x1="100" y1="803.6" x2="120" y2="803.6" stroke="#333"/>
+<text x="95" y="807.6" font-size="12" text-anchor="end">10,000 m</text>
+<line x1="110" y1="841.8" x2="120" y2="841.8" stroke="#333"/>
+<line x1="100" y1="880.0" x2="120" y2="880.0" stroke="#333"/>
+<text x="95" y="884.0" font-size="12" text-anchor="end">11,000 m</text>
+<line x1="120" y1="879.5" x2="345" y2="879.5" stroke="#e05a47" stroke-width="2"/>
+<text x="355" y="884.5" font-size="13" fill="#e05a47" font-weight="bold">Challenger Deep, about 10,994 m: GOAL!</text>
+<circle cx="340" cy="43.1" r="4" fill="#f7c948"/>
+<line x1="340" y1="43.1" x2="352" y2="65.1" stroke="#999"/>
+<text x="355" y="69.1" font-size="11" fill="#555">scuba divers (about 40 m)</text>
+<circle cx="340" cy="192.7" r="4" fill="#f7c948"/>
+<line x1="340" y1="192.7" x2="352" y2="192.7" stroke="#999"/>
+<text x="355" y="196.7" font-size="11" fill="#555">sperm whales dive here</text>
+<circle cx="340" cy="330.2" r="4" fill="#f7c948"/>
+<line x1="340" y1="330.2" x2="352" y2="330.2" stroke="#999"/>
+<text x="355" y="334.2" font-size="11" fill="#555">Titanic wreck (about 3,800 m)</text>
+<circle cx="340" cy="676.6" r="4" fill="#f7c948"/>
+<line x1="340" y1="676.6" x2="352" y2="676.6" stroke="#999"/>
+<text x="355" y="680.6" font-size="11" fill="#555">deepest fish ever filmed: a snailfish</text>
+<text x="230" y="25" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b3c5d">Surface</text>
+</svg>
+</div>
+
+</body>
+</html>
